@@ -1,0 +1,2 @@
+n,n_expr_features,n_meth_features,best_lambda_idx,cluster_sizes,sex_fisher_p,resp_fisher_p,cluster_sex_resp_4way_p
+79,2000,2000,8,47/32,0.61665279519141325,0.1134717684454161,0.3795262047379526

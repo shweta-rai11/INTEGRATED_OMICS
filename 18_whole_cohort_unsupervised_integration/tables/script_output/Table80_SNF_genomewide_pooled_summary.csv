@@ -1,0 +1,2 @@
+n,K,alpha,T,eigengap_best_C,cluster_sizes,sex_graph_obs,sex_graph_perm_p,sex_fisher_p,sex_NMI,resp_graph_obs,resp_graph_perm_p,resp_fisher_p,female_resp_graph_effect,male_resp_graph_effect,interaction_diff,interaction_z,interaction_perm_p
+79,16,0.5,20,2,43/36,2.568643186279867e-4,0.041495850414958506,0.8089773788373565,6.529515961536173e-4,-2.5054869998845236e-4,0.9736026397360263,0.2630584202980642,-1.7767456563885526e-4,1.0563512810238176e-4,-2.83309693741237e-4,-0.5276350361202549,0.5920407959204079

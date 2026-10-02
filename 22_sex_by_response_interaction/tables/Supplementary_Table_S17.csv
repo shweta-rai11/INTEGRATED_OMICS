@@ -1,0 +1,4 @@
+﻿Supplementary Table S17. Calibration of the genome-wide sex-by-response interaction tests against the permutation null,,,,,,,,
+omic,n_features,obs_frac_p05,obs_lambda,null_mean_frac_p05,null_q95_frac_p05,null_mean_lambda,p_perm_frac,n_perm
+expression,18146,0.0356001322605532,0.8851263452068541,0.0513325250743965,0.0977625923068444,1.050151315328594,0.7326732673267327,100
+methylation,829002,0.1821575822495,2.820312768852068,0.0541823783296059,0.1353841124629373,1.215765300179877,0.0476190476190476,20

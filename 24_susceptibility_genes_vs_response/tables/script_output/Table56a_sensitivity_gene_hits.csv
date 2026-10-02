@@ -1,0 +1,8 @@
+analysis,n_features,female_p05,female_fdr10,male_p05,male_fdr10,interaction_p05,interaction_fdr10,expected_p05
+expression | primary,38,0,0,2,0,2,0,1.9000000000000001
+methylation score | primary,39,2,1,2,0,1,1,1.9500000000000002
+expression | no cell adjustment,38,1,0,3,0,2,0,1.9000000000000001
+methylation score | no cell adjustment,39,1,1,2,0,2,1,1.9500000000000002
+expression | good vs no,38,2,0,1,0,NA,NA,1.9000000000000001
+methylation score | good vs no,39,2,0,1,0,NA,NA,1.9500000000000002
+methylation score | Zhou-masked probes removed,39,2,1,2,0,1,1,1.9500000000000002

@@ -1,0 +1,7 @@
+﻿Test,Women (56),Men (23)
+"Expression: genes at p < 0.05, of 38 (permutation mean)",0 (1.7); p = 1.00,2 (1.5); p = 0.43
+"Methylation: genes at p < 0.05, of 39 scores (permutation mean)",2 (1.9); p = 0.33,2 (2.1); p = 0.38
+"Self-contained gene-set test, expression",p = 0.53,p = 0.15
+"Self-contained gene-set test, methylation",p = 0.52,p = 0.58
+"Expression risk score, AUROC (95% CI)",0.49 (0.34–0.65),0.71 (0.49–0.93)
+"Methylation risk score, AUROC (95% CI)",0.49 (0.33–0.64),0.52 (0.26–0.77)

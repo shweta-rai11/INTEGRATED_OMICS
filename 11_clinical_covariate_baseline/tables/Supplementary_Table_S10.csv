@@ -1,0 +1,5 @@
+﻿Supplementary Table S10. Clinical-covariate baseline: cross-validated AUROC and permutation null by stratum,,,,,,,,,
+stratum,n,n_resp,predictors,auroc,ci_lo,ci_hi,null_mean,perm_p,n_perm
+female,56,27,age+rf_pos+ccp_pos+smoke_now+etn,0.489144316730524,0.331482636330564,0.646805997130483,0.414224137931034,0.208955223880597,200
+male,23,11,age+rf_pos+ccp_pos+smoke_now+etn,0.0909090909090909,0,0.216278401079701,0.373655303030303,0.995024875621891,200
+all,79,38,age+rf_pos+ccp_pos+smoke_now+etn+male,0.34403080872914,0.222110158774757,0.465951458683523,0.411344672657253,0.835820895522388,200

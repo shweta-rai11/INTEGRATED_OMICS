@@ -1,0 +1,5 @@
+omics,method,auroc,ci_lo,ci_hi,n,excludes_chance,omics_label
+methylation,Elastic Net,0.27777777777777785,0.11140514437032964,0.4441504111852259,37,TRUE,Methylation-only
+methylation,Random Forest,0.3026315789473684,0.1269588433148778,0.478304314579859,37,TRUE,Methylation-only
+transcriptomics,Elastic Net,0.4619883040935672,0.2667732213143448,0.6572033868727898,37,FALSE,Transcriptomics-only
+transcriptomics,Random Forest,0.3801169590643275,0.19512604591642677,0.5651078722122281,37,FALSE,Transcriptomics-only

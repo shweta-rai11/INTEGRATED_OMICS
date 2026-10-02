@@ -1,0 +1,62 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.4.3 
+2: package ‘tidyr’ was built under R version 4.4.3 
+3: package ‘readr’ was built under R version 4.4.3 
+4: package ‘ggplot2’ was built under R version 4.4.3 
+5: package ‘ggrepel’ was built under R version 4.4.3 
+
+===== Script 21: CD14/CD4 cell-type replication of the PBMC response signal =====
+[check] PBMC refit vs script 05 Table3: 36292 genes, max |dlogFC| = 2.22e-16, max |dp| = 1.11e-16
+[B] Permutation null: 500 patient-level label shuffles (sex x drug strata), 2 cores...
+
+PBMC top-200 signature concordance, observed vs permutation null:
+  signature_sex tissue n_genes frac_same_sign spearman_rho comparison
+1        female   CD14     140          0.764        0.543   same sex
+2        female   CD14     140          0.543        0.082  other sex
+3        female    CD4     179          0.637        0.307   same sex
+4        female    CD4     179          0.419       -0.048  other sex
+5          male   CD14     155          0.510        0.168   same sex
+6          male   CD14     155          0.606        0.121  other sex
+7          male    CD4     180          0.667        0.204   same sex
+8          male    CD4     180          0.583        0.011  other sex
+  null_mean_frac null_q95_frac p_perm_frac null_mean_rho p_perm_rho
+1          0.788         0.913       0.653         0.525      0.459
+2          0.504         0.693       0.381         0.008      0.339
+3          0.739         0.882       0.870         0.439      0.790
+4          0.497         0.679       0.768        -0.004      0.603
+5          0.751         0.883       0.996         0.506      0.978
+6          0.506         0.662       0.144         0.013      0.281
+7          0.744         0.888       0.836         0.449      0.954
+8          0.496         0.659       0.190        -0.007      0.437
+
+[A] Candidate calls in CD14/CD4 (expression-layer candidates, >=2 angles):
+      sex tissue                                call  n
+1  female   CD14            not expressed (filtered) 19
+2  female   CD14 replicated (same direction, p<0.05)  5
+3  female   CD14                  reversed direction  7
+4  female   CD14                same direction, n.s. 26
+5  female    CD4            not expressed (filtered)  4
+6  female    CD4 replicated (same direction, p<0.05)  5
+7  female    CD4                  reversed direction 16
+8  female    CD4                same direction, n.s. 32
+9    male   CD14            not expressed (filtered) 21
+10   male   CD14 replicated (same direction, p<0.05)  4
+11   male   CD14                  reversed direction 49
+12   male   CD14                same direction, n.s. 45
+13   male    CD4            not expressed (filtered)  9
+14   male    CD4 replicated (same direction, p<0.05)  6
+15   male    CD4                  reversed direction 36
+16   male    CD4                same direction, n.s. 68
+     sex tissue   n n_same frac_same binom_p_vs_half_UNCALIBRATED
+1 female   CD14  38     31 0.8157895                 0.0000580835
+2 female    CD4  53     37 0.6981132                 0.0027431724
+3   male   CD14  98     49 0.5000000                 0.5401965845
+4   male    CD4 110     74 0.6727273                 0.0001856256
+  null_reference_frac null_reference_q95 exceeds_null_q95
+1           0.7881423          0.9131429            FALSE
+2           0.7386813          0.8816430            FALSE
+3           0.7512751          0.8834419            FALSE
+4           0.7443401          0.8878210            FALSE
+
+Outputs: analyses/10_celltype_replication_CD14_CD4/results/tables/Table49{,b,c,d,e}_*.csv, analyses/10_celltype_replication_CD14_CD4/results/figures/Figure13-14_*.jpg
+=== Script 21 (CD14/CD4 cell-type replication) complete ===

@@ -1,0 +1,61 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.4.3 
+2: package 'tidyr' was built under R version 4.4.3 
+3: package 'readr' was built under R version 4.4.3 
+4: package 'ggplot2' was built under R version 4.4.3 
+
+===== Script 24b: per-sex, per-gene response profile of the 39 genes =====
+[map] PBMC_expression   38/39 genes
+[map] CD14_expression   36/39 genes
+[map] CD4_expression    37/39 genes
+[map] PBMC_methylation  39/39 genes
+[perm] 1000 label permutations x 4 layers x 2 sexes...
+
+----- FEMALE -----
+    gene            layer                                  call   resp
+ HLA-DMA PBMC_methylation             response gene (FWER<0.05) higher
+    AIF1 PBMC_methylation suggestive (p<0.05, both drugs agree) higher
+    LSM2   CD4_expression suggestive (p<0.05, both drugs agree)  lower
+        vs_RA logFC       p  FWER              ADA             ETA
+ less RA-like  0.27 0.00028 0.006 +0.29 (p=0.0075) +0.21 (p=0.064)
+ less RA-like  0.21 0.02100 0.330  +0.25 (p=0.049)  +0.13 (p=0.36)
+ more RA-like -0.16 0.04100 0.630   -0.13 (p=0.14)  -0.04 (p=0.77)
+
+----- MALE -----
+  gene            layer                                  call   resp
+  PRR3  PBMC_expression                 suggestive (FWER<0.2) higher
+  AIF1  PBMC_expression suggestive (p<0.05, both drugs agree)  lower
+ WDR46 PBMC_methylation suggestive (p<0.05, both drugs agree)  lower
+ RING1   CD4_expression suggestive (p<0.05, both drugs agree)  lower
+ IKZF3 PBMC_methylation suggestive (p<0.05, both drugs agree)  lower
+ IKZF3  CD14_expression suggestive (p<0.05, both drugs agree) higher
+        vs_RA logFC      p  FWER             ADA              ETA
+ less RA-like  0.38 0.0035 0.082  +0.23 (p=0.43) +0.39 (p=0.0063)
+ less RA-like -0.33 0.0200 0.380  -0.15 (p=0.58)  -0.44 (p=0.049)
+ less RA-like -0.12 0.0240 0.470  -0.05 (p=0.69)  -0.18 (p=0.016)
+ more RA-like -0.28 0.0370 0.500  -0.23 (p=0.29)   -0.28 (p=0.15)
+         <NA> -0.13 0.0370 0.610  -0.06 (p=0.67)  -0.18 (p=0.035)
+ less RA-like  0.83 0.0380 0.570 +1.30 (p=0.052)   +0.51 (p=0.34)
+
+Counts of calls per sex x layer (39 genes; ~2 nominal hits per layer expected by chance):
+    sex            layer no evidence suggestive (p<0.05, both drugs agree)
+ female  CD14_expression          36                                     0
+ female   CD4_expression          36                                     1
+ female  PBMC_expression          38                                     0
+ female PBMC_methylation          37                                     1
+   male  CD14_expression          35                                     1
+   male   CD4_expression          36                                     1
+   male  PBMC_expression          36                                     1
+   male PBMC_methylation          37                                     2
+ response gene (FWER<0.05) suggestive (FWER<0.2)
+                         0                     0
+                         0                     0
+                         0                     0
+                         1                     0
+                         0                     0
+                         0                     0
+                         0                     1
+                         0                     0
+
+Outputs: analyses/13_cross_omics_39_response/results/tables/Table57{a,b,c}_*.csv, analyses/13_cross_omics_39_response/results/figures/Figure17_*.jpg
+=== Script 24b complete ===

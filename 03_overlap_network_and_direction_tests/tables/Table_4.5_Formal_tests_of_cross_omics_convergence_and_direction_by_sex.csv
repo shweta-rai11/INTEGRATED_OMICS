@@ -1,0 +1,17 @@
+﻿Test,Sex,Genes tested,Observed,Estimate (95% CI),p,Adjusted p
+Overlap of differential expression and differential methylation,Women,"14,885",744 with both,OR 1.24 (1.12–1.37),2.0 × 10⁻⁵,1.6 × 10⁻⁴
+,Men,"14,885",799 with both,OR 1.28 (1.16–1.41),9.6 × 10⁻⁷,1.5 × 10⁻⁵
+Network convergence,Women,"7,933",93 (82.6 expected),OR 1.16 (0.91–1.47),0.21,0.49
+,Men,"7,911",91 (74.4 expected),OR 1.30 (1.01–1.65),0.037,0.15
+Causal-gene enrichment for methylated regions,Women,"1,472",7 of 32,OR 1.44 (0.52–3.46),0.47,0.57
+,Men,"1,474",6 of 25,OR 1.67 (0.54–4.42),0.27,0.52
+"Direction, all regions",Women,708,314 hypermethylated and down-regulated,OR 0.74 (0.51–1.06),0.097,0.31
+,Men,776,325 hypermethylated and down-regulated,OR 0.56 (0.39–0.80),0.0011,0.0059
+"Direction, promoter regions",Women,484,199,OR 0.80 (0.51–1.24),0.34,0.52
+,Men,583,267,OR 0.74 (0.46–1.18),0.21,0.49
+"Direction, gene-body regions",Women,188,97,OR 1.15 (0.50–2.60),0.70,0.75
+,Men,150,44,OR 0.93 (0.40–2.20),0.85,0.85
+Sign agreement of the two Mendelian randomisation estimates,Women,26,16 opposite in sign,0.62 (0.41–0.80),0.33,0.52
+,Men,19,12 opposite in sign,0.63 (0.38–0.84),0.36,0.52
+"Sign agreement, non-MHC genes",Women,12,8 opposite in sign,0.67 (0.35–0.90),0.39,0.52
+,Men,9,6 opposite in sign,0.67 (0.30–0.93),0.51,0.58

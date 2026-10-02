@@ -1,0 +1,7 @@
+﻿Research question,Finding,Principal evidence
+1. Are differentially expressed genes enriched for differentially methylated regions?,"Yes, in both sexes",Odds ratio 1.24 in women and 1.28 in men; adjusted p = 1.6 × 10⁻⁴ and 1.5 × 10⁻⁵ (Table 4.5)
+"2. Do the layers converge at network level, and are their directions related?",No,"Network overlap not significant after correction; no excess of hypermethylation with lower expression, and a deficit in men (Table 4.5)"
+"3. Which genes combine observational and genetic evidence, and which are robust to cell composition?",39 biomarker genes; 11 non-MHC genes robust in at least one sex,Tier 1 or Tier 2 in at least one sex (Table 4.6); 17 of 33 genes in women and 6 of 27 in men robust
+4. Is any biomarker sex-specific?,No,Smallest corrected interaction false discovery rate 0.17; no gene sex-differential in both layers genome-wide
+5. Do expression and methylation predict response to anti-TNF therapy?,No,Benchmark AUROC 0.34 to 0.52 (Table 4.7); one of 34 omics-model intervals above 0.5; integration did not improve on either layer; no replication across cell compartments or in the external cohort
+6. Do the susceptibility genes carry response information?,Not as a set; one locus,"Gene-set tests and risk score not significant (Table 4.12); HLA-DMA methylation in women family-wise p = 0.012, sex-by-response interaction family-wise p = 0.005"

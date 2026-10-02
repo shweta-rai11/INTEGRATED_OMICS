@@ -1,0 +1,30 @@
+﻿"Supplementary Table S11. Cross-validated AUROC of all stratified response models (drug-by-sex joint models, sex-stratified joint models, and sex-pooled single-layer models)",,,,,,,,,
+analysis,sex,method,auroc,ci_lo,ci_hi,n,excludes_chance,omics,omics_label
+"adalimumab, by sex, joint",female,DIABLO,0.4038461538461538,0.2153880784096102,0.5923042292826974,27,False,,
+"adalimumab, by sex, joint",female,Random Forest,0.3076923076923076,0.0949545428252121,0.5204300725594032,27,False,,
+"adalimumab, by sex, joint",female,SNF (response_informed),0.3351648351648351,0.1162544869631029,0.5540751833665674,27,False,,
+"adalimumab, by sex, joint",female,SNF (unsupervised),0.1648351648351648,0,0.3396114380162859,27,True,,
+"adalimumab, by sex, joint",male,DIABLO,0.3,0,0.6098975161522806,10,False,,
+"adalimumab, by sex, joint",male,Random Forest,0.14,0,0.3816405886322715,10,True,,
+"adalimumab, by sex, joint",male,SNF (response_informed),0.32,0,0.7348461825388981,10,False,,
+"adalimumab, by sex, joint",male,SNF (unsupervised),0,0,0,10,True,,
+"etanercept, by sex, joint",female,DIABLO,0.4975961538461538,0.3220879836189919,0.6731043240733158,29,False,,
+"etanercept, by sex, joint",female,Random Forest,0.6658653846153845,0.4556902672541121,0.8760405019766571,29,False,,
+"etanercept, by sex, joint",female,SNF (response_informed),0.6298076923076922,0.4186281061532966,0.840987278462088,29,False,,
+"etanercept, by sex, joint",female,SNF (unsupervised),0.3798076923076923,0.168229052724726,0.5913863318906586,29,False,,
+"etanercept, by sex, joint",male,DIABLO,0.6666666666666666,0.4600683225651463,0.8732650107681872,13,False,,
+"etanercept, by sex, joint",male,Random Forest,0.8095238095238095,0.5593788212027755,1,13,True,,
+"etanercept, by sex, joint",male,SNF (response_informed),0.619047619047619,0.2788883326249529,0.959206905470285,13,False,,
+"etanercept, by sex, joint",male,SNF (unsupervised),0.5952380952380951,0.243537609216032,0.9469385812601584,13,False,,
+"women, drugs pooled, joint",,DIABLO,0.4661558109833971,0.3149665802727803,0.617345041694014,56,False,,
+"women, drugs pooled, joint",,Random Forest,0.5632183908045978,0.4095636754710043,0.716873106138191,56,False,,
+"men, drugs pooled, joint",,DIABLO,0.5227272727272727,0.2734215764796059,0.7720329689749394,23,False,,
+"men, drugs pooled, joint",,Random Forest,0.5757575757575757,0.3212897645032318,0.8302253870119198,23,False,,
+"adalimumab, sexes pooled, single layer",,Elastic Net,0.2777777777777778,0.1114051443703296,0.4441504111852259,37,True,methylation,Methylation-only
+"adalimumab, sexes pooled, single layer",,Random Forest,0.3026315789473684,0.1269588433148778,0.478304314579859,37,True,methylation,Methylation-only
+"adalimumab, sexes pooled, single layer",,Elastic Net,0.4619883040935672,0.2667732213143448,0.6572033868727898,37,False,transcriptomics,Transcriptomics-only
+"adalimumab, sexes pooled, single layer",,Random Forest,0.3801169590643275,0.1951260459164267,0.5651078722122281,37,False,transcriptomics,Transcriptomics-only
+"etanercept, sexes pooled, single layer",,Elastic Net,0.4073226544622426,0.2276052028488458,0.5870401060756392,42,False,methylation,Methylation-only
+"etanercept, sexes pooled, single layer",,Random Forest,0.4965675057208238,0.315491687523531,0.6776433239181165,42,False,methylation,Methylation-only
+"etanercept, sexes pooled, single layer",,Elastic Net,0.3935926773455376,0.215827631452742,0.5713577232383334,42,False,transcriptomics,Transcriptomics-only
+"etanercept, sexes pooled, single layer",,Random Forest,0.2620137299771167,0.1102742794152796,0.4137531805389537,42,True,transcriptomics,Transcriptomics-only

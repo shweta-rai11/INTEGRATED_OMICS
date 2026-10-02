@@ -1,0 +1,15 @@
+Warning messages:
+1: package ‘lattice’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+3: package ‘dplyr’ was built under R version 4.4.3 
+4: package ‘readr’ was built under R version 4.4.3 
+
+===== Script 32b: DIABLO, sex as supervised outcome, genome-wide, pooled (parallel+resumable) =====
+[settings] top_expr=50 top_meth=100 ncomp=2 folds=5 repeats=5 perm=150 cores=2
+[cohort] n=79 (female=56, male=23)
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.

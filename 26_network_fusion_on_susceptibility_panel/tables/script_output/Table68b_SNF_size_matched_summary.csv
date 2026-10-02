@@ -1,0 +1,2 @@
+n_draws,frac_fisher_p05,frac_graph_p05,median_graph_z,median_resp_rate_spread,male_graph_z,frac_women_graph_z_above_male,male_resp_rate_spread,frac_women_spread_above_male
+1000,0.027,0.022,-0.40986680700448164,0.1384615384615384,-0.13866050140436853,0.368,0.30303030303030304,0.171

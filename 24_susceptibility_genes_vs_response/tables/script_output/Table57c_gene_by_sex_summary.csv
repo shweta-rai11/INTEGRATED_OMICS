@@ -1,0 +1,79 @@
+sex,gene,best_call,layers_with_evidence,MHC,found_in
+female,HLA-DMA,response gene (FWER<0.05),"PBMC_methylation (higher, p=0.000284)",TRUE,both
+female,AIF1,"suggestive (p<0.05, both drugs agree)","PBMC_methylation (higher, p=0.0212)",TRUE,both
+female,LSM2,"suggestive (p<0.05, both drugs agree)","CD4_expression (lower, p=0.0408)",TRUE,female
+female,AP4B1,no evidence,,FALSE,both
+female,BRD2,no evidence,,TRUE,both
+female,C6orf136,no evidence,,TRUE,both
+female,CSNK2B,no evidence,,TRUE,both
+female,DAXX,no evidence,,TRUE,both
+female,EIF3B,no evidence,,FALSE,both
+female,GNL1,no evidence,,TRUE,female
+female,GPSM3,no evidence,,TRUE,female
+female,H2AC15,no evidence,,TRUE,both
+female,HLA-DPA1,no evidence,,TRUE,female
+female,HLA-DRB1,no evidence,,TRUE,both
+female,IKZF3,no evidence,,FALSE,both
+female,IKZF4,no evidence,,FALSE,female
+female,INPP5B,no evidence,,FALSE,both
+female,KLF2,no evidence,,FALSE,both
+female,LAX1,no evidence,,FALSE,female
+female,LPCAT2,no evidence,,FALSE,both
+female,MED1,no evidence,,FALSE,male
+female,PEX13,no evidence,,FALSE,female
+female,PGAP3,no evidence,,FALSE,both
+female,PHF19,no evidence,,FALSE,both
+female,PRR3,no evidence,,TRUE,male
+female,PUS10,no evidence,,FALSE,female
+female,RASSF5,no evidence,,FALSE,female
+female,RETSAT,no evidence,,FALSE,female
+female,RING1,no evidence,,TRUE,male
+female,RPS18,no evidence,,TRUE,male
+female,SH2B1,no evidence,,FALSE,both
+female,SLC46A3,no evidence,,FALSE,male
+female,SYNGAP1,no evidence,,TRUE,female
+female,VARS2,no evidence,,TRUE,both
+female,VPS52,no evidence,,TRUE,both
+female,WBP2,no evidence,,FALSE,male
+female,WDR46,no evidence,,TRUE,both
+female,ZBTB9,no evidence,,TRUE,female
+female,ZNF785,no evidence,,FALSE,both
+male,PRR3,suggestive (FWER<0.2),"PBMC_expression (higher, p=0.00354)",TRUE,male
+male,AIF1,"suggestive (p<0.05, both drugs agree)","PBMC_expression (lower, p=0.0198)",TRUE,both
+male,IKZF3,"suggestive (p<0.05, both drugs agree)","PBMC_methylation (lower, p=0.0368); CD14_expression (higher, p=0.0379)",FALSE,both
+male,RING1,"suggestive (p<0.05, both drugs agree)","CD4_expression (lower, p=0.0367)",TRUE,male
+male,WDR46,"suggestive (p<0.05, both drugs agree)","PBMC_methylation (lower, p=0.0236)",TRUE,both
+male,AP4B1,no evidence,,FALSE,both
+male,BRD2,no evidence,,TRUE,both
+male,C6orf136,no evidence,,TRUE,both
+male,CSNK2B,no evidence,,TRUE,both
+male,DAXX,no evidence,,TRUE,both
+male,EIF3B,no evidence,,FALSE,both
+male,GNL1,no evidence,,TRUE,female
+male,GPSM3,no evidence,,TRUE,female
+male,H2AC15,no evidence,,TRUE,both
+male,HLA-DMA,no evidence,,TRUE,both
+male,HLA-DPA1,no evidence,,TRUE,female
+male,HLA-DRB1,no evidence,,TRUE,both
+male,IKZF4,no evidence,,FALSE,female
+male,INPP5B,no evidence,,FALSE,both
+male,KLF2,no evidence,,FALSE,both
+male,LAX1,no evidence,,FALSE,female
+male,LPCAT2,no evidence,,FALSE,both
+male,LSM2,no evidence,,TRUE,female
+male,MED1,no evidence,,FALSE,male
+male,PEX13,no evidence,,FALSE,female
+male,PGAP3,no evidence,,FALSE,both
+male,PHF19,no evidence,,FALSE,both
+male,PUS10,no evidence,,FALSE,female
+male,RASSF5,no evidence,,FALSE,female
+male,RETSAT,no evidence,,FALSE,female
+male,RPS18,no evidence,,TRUE,male
+male,SH2B1,no evidence,,FALSE,both
+male,SLC46A3,no evidence,,FALSE,male
+male,SYNGAP1,no evidence,,TRUE,female
+male,VARS2,no evidence,,TRUE,both
+male,VPS52,no evidence,,TRUE,both
+male,WBP2,no evidence,,FALSE,male
+male,ZBTB9,no evidence,,TRUE,female
+male,ZNF785,no evidence,,FALSE,both

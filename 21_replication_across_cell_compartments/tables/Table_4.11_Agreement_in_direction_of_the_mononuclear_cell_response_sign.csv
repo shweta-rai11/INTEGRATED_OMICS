@@ -1,0 +1,5 @@
+﻿Signature,Population,Genes,Same direction,Null mean,Permutation p
+Women,Monocytes,140,76%,79%,0.65
+Women,CD4-positive T cells,179,64%,74%,0.87
+Men,Monocytes,155,51%,75%,1.00
+Men,CD4-positive T cells,180,67%,74%,0.84

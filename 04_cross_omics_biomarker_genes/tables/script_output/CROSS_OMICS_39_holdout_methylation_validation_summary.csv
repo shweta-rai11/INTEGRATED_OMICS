@@ -1,0 +1,7 @@
+sex,n_holdout,n_RA,n_control,set,n_regions,same_direction,pct_same_direction,p_direction_binomial,replicated_p05,pct_replicated,p_replication_binomial,spearman_effect
+female,146,75,71,"regions of the biomarker genes (best region per gene, unique regions)",13,11,84.6,0.01123046875,9,69.2,1.16173822021485e-09,0.703
+female,146,75,71,all regions significant at discovery (FDR < 0.05),2654,1858,70,3.59617374792591e-97,1239,46.7,0,0.426
+female,146,75,71,candidate regions not significant at discovery,1197,924,77.2,2.41503424931166e-83,697,58.2,0,0.536
+male,58,30,28,"regions of the biomarker genes (best region per gene, unique regions)",12,12,100,0.000244140625,2,16.7,0.118359856971487,0.741
+male,58,30,28,all regions significant at discovery (FDR < 0.05),2375,1571,66.1,6.08657195780794e-57,263,11.1,2.71156675901754e-32,0.311
+male,58,30,28,candidate regions not significant at discovery,1277,911,71.3,2.81586608838226e-54,129,10.1,9.06768918599129e-14,0.407

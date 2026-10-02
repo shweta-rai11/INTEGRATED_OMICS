@@ -1,0 +1,105 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.4.3 
+2: package 'tidyr' was built under R version 4.4.3 
+3: package 'readr' was built under R version 4.4.3 
+4: package 'ggplot2' was built under R version 4.4.3 
+
+===== Script 26: SNF on 37 genes + linked CpGs, women and men separately =====
+[settings] T=20 alpha=0.5 K=max(5,round(n/5)) C=2; permutations 10000; subsamples 200; size-matched draws 1000
+'select()' returned 1:many mapping between keys and columns
+[data] n=79; expression 37 genes; methylation 971 CpGs
+    sex       drug non resp
+ female Adalimumab  13   14
+ female Etanercept  16   13
+   male Adalimumab   5    5
+   male Etanercept   7    6
+
+[1] female n=56 K=11 | clusters 27/29 | responder rate by cluster 0.56/0.41 | Fisher p=0.422 | NMI=0.015 perm p=0.4241 | graph z=-0.97 perm p=0.8384 | eigengap best C=3
+       response
+cluster non resp
+      1  12   15
+      2  17   12
+
+[1] male n=23 K=5 | clusters 11/12 | responder rate by cluster 0.64/0.33 | Fisher p=0.22 | NMI=0.067 perm p=0.2360 | graph z=-0.14 perm p=0.5154 | eigengap best C=3
+       response
+cluster non resp
+      1   4    7
+      2   8    4
+Warning messages:
+1: In wilcox.test.default(x = DATA[[1L]], y = DATA[[2L]], ...) :
+  cannot compute exact p-value with ties
+2: In wilcox.test.default(x = DATA[[1L]], y = DATA[[2L]], ...) :
+  cannot compute exact p-value with ties
+
+[1] Cluster vs covariates / 3-level EULAR response:
+    sex drug_fisher_p age_wilcox_p cellPC1_wilcox_p cellPC2_wilcox_p
+ female     0.3002852    0.4264175        0.6722423        0.5911742
+   male     1.0000000    0.3886509        0.4491368        0.9279080
+ response_3level_fisher_p
+                0.4967081
+                0.4093536
+
+[2] Variants (non-grid):
+    sex                        variant  K    sizes      resp_rate fisher_p
+ female primary (fused, adjusted, C=2) 11    29/27      0.41/0.56   0.4220
+ female    fused, adjusted, C=eigengap 11 20/16/20 0.45/0.62/0.40   0.4460
+ female           expression only, C=2 11    30/26      0.50/0.46   0.7950
+ female          methylation only, C=2 11    22/34      0.50/0.47   1.0000
+ female         fused, unadjusted, C=2 11    32/24      0.44/0.54   0.5900
+   male primary (fused, adjusted, C=2)  5    12/11      0.33/0.64   0.2200
+   male    fused, adjusted, C=eigengap  5    9/8/6 0.33/0.50/0.67   0.4420
+   male           expression only, C=2  5    13/10      0.31/0.70   0.0995
+   male          methylation only, C=2  5    13/10      0.46/0.50   1.0000
+   male         fused, unadjusted, C=2  5    10/13      0.40/0.54   0.6800
+ NMI_p graph_z graph_p
+ 0.416   -0.96   0.838
+ 0.398   -0.97   0.840
+ 0.800   -1.90   0.991
+ 1.000   -0.18   0.496
+ 0.583   -1.19   0.901
+ 0.226   -0.13   0.519
+ 0.457   -0.13   0.512
+ 0.109    0.24   0.364
+ 1.000    0.25   0.334
+ 0.684    0.38   0.316
+
+[2] K x alpha grid summary (C=2):
+    sex n_settings frac_fisher_p05 frac_graph_p05 median_fisher_p
+ female         12               0              0       0.2689234
+   male          9               0              0       0.2203468
+ median_graph_z
+     -0.8790894
+      0.3314705
+
+[3] Cluster stability (80% subsamples, ARI vs full-data clusters):
+    sex median_ARI       q25       q75 frac_ARI_gt_0.5
+ female  0.3928613 0.2323179 0.5185622           0.380
+   male  0.6012346 0.2976451 0.7888889           0.505
+
+[4] Women subsampled to n=23 (men's drug x response make-up):
+ n_draws frac_fisher_p05 frac_graph_p05 median_graph_z median_resp_rate_spread
+    1000           0.027          0.022     -0.4098668               0.1384615
+ male_graph_z frac_women_graph_z_above_male male_resp_rate_spread
+   -0.1386605                         0.368             0.3030303
+ frac_women_spread_above_male
+                        0.171
+
+[5] Features separating the clusters (FDR<0.05 count; top 5 genes per sex):
+    sex       block n_tested n_fdr05
+ female  expression       37       8
+ female methylation      971     128
+   male  expression       37       3
+   male methylation      971       0
+    sex     gene  diff   fdr
+ female HLA-DRB1 -0.98 0.012
+ female     AIF1 -0.96 0.012
+ female C6orf136  0.76 0.012
+ female     PRR3  0.76 0.012
+ female   INPP5B  0.78 0.021
+   male    IKZF3  1.22 0.035
+   male     LAX1  1.29 0.035
+   male   LPCAT2 -1.22 0.035
+   male     AIF1 -1.24 0.057
+   male   CSNK2B -1.05 0.066
+
+=== Script 26 complete ===

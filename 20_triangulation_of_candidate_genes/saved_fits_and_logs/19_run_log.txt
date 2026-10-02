@@ -1,0 +1,100 @@
+
+===== Script 19: sex-specific multi-angle biomarker triangulation =====
+[E7] 18146 genes tested; p_sex_diff<0.05: 633 (3.5%, ~5% expected under null); FDR<0.1: 0
+# A tibble: 5 × 2
+  pattern                     n
+  <chr>                   <int>
+1 female-specific            83
+2 male-specific             320
+3 not sex-differential    17726
+4 opposite direction         10
+5 shared (same direction)     7
+
+[E1-E7] 957 sex x gene rows with >=1 angle; 189 with >=2 angles.
+# A tibble: 8 × 3
+  sex    tier                                     n
+  <chr>  <chr>                                <int>
+1 female Tier 1: >=3 angles, both omic layers     8
+2 female Tier 2: 2 angles, both omic layers       8
+3 female Tier 3: >=2 angles, one omic layer      46
+4 female single angle                           347
+5 male   Tier 1: >=3 angles, both omic layers     8
+6 male   Tier 2: 2 angles, both omic layers       6
+7 male   Tier 3: >=2 angles, one omic layer     113
+8 male   single angle                           421
+
+Top candidates per sex (>=2 angles):
+   sex    gene     n_families n_angles multi_omic sex_specificity        
+1  female TRIM24   3          3         TRUE      sex-specific           
+2  female DNAL4    2          5         TRUE      sex-specific           
+3  female SLC26A1  2          4         TRUE      sex-specific           
+4  female SNRNP25  2          4        FALSE      sex-specific           
+5  female KCNK17   2          3        FALSE      sex-specific           
+6  female RCAN2    2          2         TRUE      sex-specific           
+7  female FUNDC1   2          2         TRUE      sex-specific           
+8  female HIBADH   2          2        FALSE      supported in both sexes
+9  female SIMC1    2          2        FALSE      supported in both sexes
+10 female PRDM5    2          2        FALSE      supported in both sexes
+11 female TERT     2          2        FALSE      sex-specific           
+12 female NEBL     2          2        FALSE      sex-specific           
+13 female LRRC75B  2          2        FALSE      sex-specific           
+14 female LRRC37A  2          2        FALSE      sex-specific           
+15 female KIR2DL1  2          2        FALSE      sex-specific           
+16 male   IL6ST-DT 3          4        FALSE      sex-specific           
+17 male   GNPDA1   3          3         TRUE      sex-specific           
+18 male   NUDT5    2          4         TRUE      sex-specific           
+19 male   BLVRA    2          4         TRUE      sex-specific           
+20 male   POGZ     2          4         TRUE      sex-specific           
+21 male   CASZ1    2          4         TRUE      sex-specific           
+22 male   COX19    2          4         TRUE      sex-specific           
+23 male   STIMATE  2          4        FALSE      sex-specific           
+24 male   NDFIP1   2          3        FALSE      sex-specific           
+25 male   AVPI1    2          3        FALSE      sex-specific           
+26 male   RPSAP8   2          3        FALSE      sex-specific           
+27 male   GLYR1P1  2          3        FALSE      sex-specific           
+28 male   UBXN1    2          3        FALSE      sex-specific           
+29 male   MMS22L   2          3        FALSE      sex-specific           
+30 male   ATR      2          3        FALSE      sex-specific           
+   angles                                                                                                  
+1  E1_genomewide_DEG; E5_SNF_structure; E7_sex_heterogeneity                                               
+2  E1_genomewide_DEG; E3_DIABLO_response; E4_DIABLO_drug_x_sex; E6_crossomic_coupling; E7_sex_heterogeneity
+3  E1_genomewide_DEG; E3_DIABLO_response; E6_crossomic_coupling; E7_sex_heterogeneity                      
+4  E1_genomewide_DEG; E3_DIABLO_response; E4_DIABLO_drug_x_sex; E7_sex_heterogeneity                       
+5  E1_genomewide_DEG; E3_DIABLO_response; E7_sex_heterogeneity                                             
+6  E2_genomewide_DMP; E5_SNF_structure                                                                     
+7  E2_genomewide_DMP; E7_sex_heterogeneity                                                                 
+8  E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+9  E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+10 E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+11 E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+12 E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+13 E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+14 E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+15 E1_genomewide_DEG; E7_sex_heterogeneity                                                                 
+16 E1_genomewide_DEG; E4_DIABLO_drug_x_sex; E5_SNF_structure; E7_sex_heterogeneity                         
+17 E1_genomewide_DEG; E5_SNF_structure; E7_sex_heterogeneity                                               
+18 E1_genomewide_DEG; E3_DIABLO_response; E6_crossomic_coupling; E7_sex_heterogeneity                      
+19 E1_genomewide_DEG; E3_DIABLO_response; E6_crossomic_coupling; E7_sex_heterogeneity                      
+20 E1_genomewide_DEG; E3_DIABLO_response; E6_crossomic_coupling; E7_sex_heterogeneity                      
+21 E1_genomewide_DEG; E3_DIABLO_response; E6_crossomic_coupling; E7_sex_heterogeneity                      
+22 E1_genomewide_DEG; E3_DIABLO_response; E6_crossomic_coupling; E7_sex_heterogeneity                      
+23 E1_genomewide_DEG; E3_DIABLO_response; E4_DIABLO_drug_x_sex; E7_sex_heterogeneity                       
+24 E1_genomewide_DEG; E3_DIABLO_response; E7_sex_heterogeneity                                             
+25 E1_genomewide_DEG; E4_DIABLO_drug_x_sex; E7_sex_heterogeneity                                           
+26 E1_genomewide_DEG; E4_DIABLO_drug_x_sex; E7_sex_heterogeneity                                           
+27 E1_genomewide_DEG; E3_DIABLO_response; E7_sex_heterogeneity                                             
+28 E1_genomewide_DEG; E3_DIABLO_response; E7_sex_heterogeneity                                             
+29 E1_genomewide_DEG; E3_DIABLO_response; E7_sex_heterogeneity                                             
+30 E1_genomewide_DEG; E3_DIABLO_response; E7_sex_heterogeneity                                             
+
+Cross-family candidates (supported by >=2 independent angle families):
+# A tibble: 4 × 3
+  sex    n_families     n
+  <chr>       <int> <int>
+1 female          2    39
+2 female          3     1
+3 male            2   106
+4 male            3     2
+
+Outputs: analyses/08_sex_specific_triangulation/results/tables/Table47{,b,c}_*.csv, analyses/08_sex_specific_triangulation/results/figures/Figure11_sex_specific_multiangle_evidence.jpg
+=== Script 19 (sex-specific multi-angle triangulation) complete ===

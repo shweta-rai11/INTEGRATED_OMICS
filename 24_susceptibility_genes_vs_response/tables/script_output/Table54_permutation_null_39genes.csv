@@ -1,0 +1,7 @@
+omic,test,n_features,obs_hits_p05,null_mean_hits,null_q95_hits,perm_p,n_perm
+expression,female,38,0,1.743,5,1,1000
+methylation,female,39,2,1.942,8,0.32967032967032966,1000
+expression,male,38,2,1.506,4,0.43356643356643354,1000
+methylation,male,39,2,2.099,9,0.3826173826173826,1000
+expression,interaction,38,2,1.613,4,0.46053946053946054,1000
+methylation,interaction,39,1,1.8,7,0.6063936063936064,1000

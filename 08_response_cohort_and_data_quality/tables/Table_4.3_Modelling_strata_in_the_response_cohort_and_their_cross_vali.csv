@@ -1,0 +1,10 @@
+﻿Stratum,Patients,Responders,Cross-validation
+"Women, both drugs",56,27,Repeated five-fold
+"Men, both drugs",23,11,Repeated five-fold
+"Women, adalimumab",27,14,Leave-one-out
+"Women, etanercept",29,13,Leave-one-out
+"Men, adalimumab",10,5,Leave-one-out
+"Men, etanercept",13,6,Leave-one-out
+"Both sexes, adalimumab",37,19,Repeated five-fold
+"Both sexes, etanercept",42,19,Repeated five-fold
+Whole cohort,79,38,Unsupervised models and interaction tests

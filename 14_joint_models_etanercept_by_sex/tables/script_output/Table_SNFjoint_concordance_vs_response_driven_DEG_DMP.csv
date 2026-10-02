@@ -1,0 +1,5 @@
+sex,omics,n_top,n_concordant
+female,transcriptomics,25,0
+female,methylation,25,0
+male,transcriptomics,25,1
+male,methylation,25,0

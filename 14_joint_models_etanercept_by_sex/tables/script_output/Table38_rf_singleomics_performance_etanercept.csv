@@ -1,0 +1,3 @@
+item,sex,drug,omics,method,n,auroc,ci_lo,ci_hi,excludes_chance
+4,pooled,Etanercept,methylation,RandomForest,42,0.4965675057208238,0.315491687523531,0.6776433239181165,FALSE
+4,pooled,Etanercept,transcriptomics,RandomForest,42,0.2620137299771167,0.11027427941527962,0.41375318053895377,TRUE

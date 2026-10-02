@@ -1,0 +1,11 @@
+model,group,view,r2_total
+A_pooled_multigroup,female,expression,22.776561975479126
+A_pooled_multigroup,female,methylation,29.37914729118347
+A_pooled_multigroup,male,expression,21.405214071273804
+A_pooled_multigroup,male,methylation,30.511963367462158
+B_pooled_singlegroup,group1,expression,25.06386637687683
+B_pooled_singlegroup,group1,methylation,31.213128566741943
+C_stratified_female,group1,expression,32.9639732837677
+C_stratified_female,group1,methylation,30.688953399658203
+C_stratified_male,group1,expression,50.11439919471741
+C_stratified_male,group1,methylation,32.251566648483276

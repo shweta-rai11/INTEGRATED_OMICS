@@ -1,0 +1,11 @@
+sex,n_holdout,n_RA,n_HC,set,n_genes,same_direction,pct_same_direction,p_direction_binomial,replicated_p05,pct_replicated,p_replication_binomial,spearman_logFC
+female,61,36,25,biomarker genes,33,32,97,3.95812094211579e-09,24,72.7,1.47670536654006e-24,0.711
+female,61,36,25,robust non-MHC biomarker genes,10,9,90,0.0107421875,9,90,1.865234375e-11,0.818
+female,61,36,25,all genes differentially expressed at discovery,5131,4944,96.4,,4050,78.9,0,0.889
+female,61,36,25,all genes not differentially expressed at discovery,10632,6983,65.7,,2641,24.8,0,0.472
+male,13,6,7,biomarker genes,27,27,100,7.45058059692382e-09,20,74.1,6.01942222129257e-21,0.737
+male,13,6,7,robust non-MHC biomarker genes,4,4,100,0.0625,2,50,0.01401875,0.4
+male,13,6,7,all genes differentially expressed at discovery,5820,5654,97.1,,4242,72.9,0,0.901
+male,13,6,7,all genes not differentially expressed at discovery,9943,6754,67.9,,1672,16.8,0,0.501
+female,,,,discovery DEGs of female tested in held-out male,5131,4982,97.1,,3863,75.3,0,0.891
+male,,,,discovery DEGs of male tested in held-out female,5820,5435,93.4,,4240,72.9,0,0.879

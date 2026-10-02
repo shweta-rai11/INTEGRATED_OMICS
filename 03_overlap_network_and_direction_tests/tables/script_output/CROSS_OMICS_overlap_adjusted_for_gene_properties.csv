@@ -1,0 +1,27 @@
+sex,analysis,n_genes,observed_both,expected_both,OR,ci_lo,ci_hi,p,note
+female,0 unadjusted Fisher exact test (as in the chapter),14885,744,659.724017467249,1.23925422813483,1.12218672844639,1.36800821524351,1.98012420846999e-05,reference
+female,"1 logistic regression, adjusted for CpGs per gene",14885,744,,1.14831728333709,1.03667875328151,1.27197801540416,0.00804145014557109,"natural spline of log2 CpGs, 4 df"
+female,"2 logistic regression, adjusted for mean expression",14885,744,,1.04289649269796,0.935759175680351,1.16230021863364,0.44758274771517,"natural spline, 4 df"
+female,"3 logistic regression, adjusted for CpGs per gene and mean expression",14885,744,,1.00715159568791,0.899764143648376,1.12735581191721,0.901410802535283,both splines
+female,4 Cochran-Mantel-Haenszel across deciles of CpGs per gene,14885,744,,1.15604708272875,1.0448858523709,1.27903431217218,0.00531454821743395,10 strata
+female,5 Cochran-Mantel-Haenszel across deciles of mean expression,14885,744,,1.04041558755108,0.934066951162332,1.15887259844946,0.48729370617707,10 strata
+female,6 Cochran-Mantel-Haenszel across expression decile x CpG quintile,14885,744,,1.02965870440756,0.921849391563606,1.15007620253889,0.623468588893909,50 strata
+female,7 permutation within deciles of CpGs per gene,14885,744,690.2944,,,,0.0030996900309969,10000 permutations; null 95% range 654-728
+female,8 permutation within expression decile x CpG quintile,14885,744,734.8131,,,,0.311768823117688,10000 permutations; null 95% range 701-769
+female,"9a genes above median expression, unadjusted Fisher",7442,575,577.956732061274,0.987576416553022,0.867627787520667,1.1242036846559,0.870862190819799,""
+female,"9b genes above median expression, adjusted for CpGs per gene",7442,575,,0.947515399442238,0.829965937489735,1.08171358802455,0.425020384611485,""
+female,"10a MHC genes excluded, unadjusted Fisher",14685,721,638.208512087164,1.24251953897027,1.12342297548592,1.37365301750188,2.09285948372107e-05,""
+female,"10b MHC genes excluded, adjusted for CpGs per gene and mean expression",14685,721,,1.01598708497183,0.906581732562162,1.13859536294902,0.784970149031161,""
+male,0 unadjusted Fisher exact test (as in the chapter),14885,799,701.83271750084,1.28082766167535,1.15956247419737,1.41441655146817,9.6294575055996e-07,reference
+male,"1 logistic regression, adjusted for CpGs per gene",14885,799,,1.18227303891221,1.06826851895215,1.3084440042376,0.00121005622161398,"natural spline of log2 CpGs, 4 df"
+male,"2 logistic regression, adjusted for mean expression",14885,799,,1.06769159456094,0.956929033559577,1.1912746934385,0.241143426003373,"natural spline, 4 df"
+male,"3 logistic regression, adjusted for CpGs per gene and mean expression",14885,799,,1.02550840300262,0.915910563326529,1.14822071798079,0.662255734225652,both splines
+male,4 Cochran-Mantel-Haenszel across deciles of CpGs per gene,14885,799,,1.19502214933748,1.08045045447875,1.32174310398724,0.000589546397824758,10 strata
+male,5 Cochran-Mantel-Haenszel across deciles of mean expression,14885,799,,1.07106589951996,0.960434998774598,1.19444018864177,0.226396875993087,10 strata
+male,6 Cochran-Mantel-Haenszel across expression decile x CpG quintile,14885,799,,1.04302056681972,0.933398865351158,1.16551663302017,0.472854338553395,50 strata
+male,7 permutation within deciles of CpGs per gene,14885,799,732.3176,,,,0.0004999500049995,10000 permutations; null 95% range 695-770
+male,8 permutation within expression decile x CpG quintile,14885,799,786.0598,,,,0.236376362363764,10000 permutations; null 95% range 751-821
+male,"9a genes above median expression, unadjusted Fisher",7442,635,629.409836065574,1.02474593691245,0.898356190853829,1.16948005751719,0.716393981241723,""
+male,"9b genes above median expression, adjusted for CpGs per gene",7442,635,,0.965979115932705,0.84542784788848,1.1037200332928,0.610793146583394,""
+male,"10a MHC genes excluded, unadjusted Fisher",14685,778,684.519713993871,1.27645131220183,1.15413601100419,1.41135384134533,1.76812410042135e-06,""
+male,"10b MHC genes excluded, adjusted for CpGs per gene and mean expression",14685,778,,1.02928519516208,0.91828868857965,1.1536982064088,0.620036738902933,""

@@ -1,0 +1,189 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.4.3 
+2: package 'tidyr' was built under R version 4.4.3 
+3: package 'readr' was built under R version 4.4.3 
+4: package 'ggplot2' was built under R version 4.4.3 
+
+===== Script 24: 39 cross-omics RA genes vs TNFi response (expression + methylation) =====
+[cohort] n=79 (female 56, male 23; responder 38, non 41)
+[0] EpiDISH: 596/600 reference CpGs present; cell PC1+PC2 explain 55% of lineage variance
+    lineage vs response (Wilcoxon, per sex):
+    sex lineage mean_resp mean_non wilcox_p wilcox_fdr
+ female       B    0.1130   0.1180   0.8960      0.896
+ female    CD4T    0.3970   0.3960   0.8570      0.896
+ female    CD8T    0.1300   0.1260   0.6700      0.896
+ female    Gran    0.0598   0.0617   0.5770      0.896
+ female    Mono    0.2040   0.2180   0.8570      0.896
+ female      NK    0.0953   0.0806   0.1680      0.896
+   male       B    0.1020   0.0887   0.4790      0.838
+   male    CD4T    0.2600   0.3490   0.1030      0.309
+   male    CD8T    0.2040   0.0950   0.0392      0.235
+   male    Gran    0.0592   0.0578   1.0000      1.000
+   male    Mono    0.2730   0.3060   0.5590      0.838
+   male      NK    0.1030   0.1040   0.7820      0.938
+[map] expression: 38/39 genes pass the PBMC expression filter; absent: ZBTB9
+[mask] 14/1041 linked CpGs are on the Zhou M_general mask
+[map] methylation: 1041 linked autosomal CpGs over 39/39 genes (core source: DMR=24, promoter=15)
+[map] gene-level methylation scores: 25092 genes (39-set present: 39)
+[1] Per-gene response tests (cell-adjusted):
+               analysis n_features female_p05 female_fdr10 male_p05 male_fdr10
+             expression         38          0            0        2          0
+ methylation gene score         39          2            1        2          0
+ interaction_p05 interaction_fdr10 expected_p05
+               2                 0         1.90
+               1                 1         1.95
+    linked CpGs: 1041; female p<0.05 = 47, male p<0.05 = 64, interaction p<0.05 = 68; any FDR<0.1 (over linked CpGs) = 7
+[2] Set-level tests (cell-adjusted; roast nrot=9999):
+        omic    sex      set n_genes roast_mixed_p roast_resp_less_RA_like_p
+  expression female    all39      38         0.535                    0.4610
+  expression female nonMHC19      19         0.349                    0.2760
+  expression female    MHC20      19         0.699                    0.6520
+  expression   male    all39      38         0.145                    0.0798
+  expression   male nonMHC19      19         0.149                    0.0542
+  expression   male    MHC20      19         0.234                    0.2670
+ methylation female    all39      39         0.522                    0.6170
+ methylation female nonMHC19      19         0.711                    0.6770
+ methylation female    MHC20      20         0.407                    0.5550
+ methylation   male    all39      39         0.578                    0.3530
+ methylation   male nonMHC19      19         0.480                    0.3340
+ methylation   male    MHC20      20         0.685                    0.3720
+ roast_resp_more_RA_like_p camera_direction camera_p
+                     0.539               Up   0.8870
+                     0.724               Up   0.8180
+                     0.348             Down   0.9890
+                     0.920               Up   0.7650
+                     0.946               Up   0.8450
+                     0.733               Up   0.7950
+                     0.383             Down   0.6760
+                     0.323             Down   0.3000
+                     0.445               Up   0.7040
+                     0.647               Up   0.0162
+                     0.667               Up   0.1270
+                     0.628               Up   0.0331
+[3] Permutation null: 1000 label permutations (within sex x drug)...
+        omic        test n_features obs_hits_p05 null_mean_hits null_q95_hits
+  expression      female         38            0           1.74             5
+ methylation      female         39            2           1.94             8
+  expression        male         38            2           1.51             4
+ methylation        male         39            2           2.10             9
+  expression interaction         38            2           1.61             4
+ methylation interaction         39            1           1.80             7
+ perm_p n_perm
+  1.000   1000
+  0.330   1000
+  0.434   1000
+  0.383   1000
+  0.461   1000
+  0.606   1000
+    genes with permutation minP FWER < 0.1:
+        omic         feature    gene        test p_parametric   p_perm
+  expression ENSG00000204576    PRR3        male     0.003500 0.003000
+ methylation         HLA-DMA HLA-DMA      female     0.000282 0.000999
+ methylation         HLA-DMA HLA-DMA interaction     0.000180 0.000999
+ p_fwer_minP
+      0.0609
+      0.0120
+      0.0050
+    RA-risk score (responder - non; AUROC = lower score predicts response):
+        omic      set    sex  n resp_minus_non     p AUROC_lower_score_resp
+  expression    MHC20 female 56       0.037600 0.635                  0.456
+  expression    MHC20   male 23      -0.039000 0.653                  0.636
+  expression    all39 female 56       0.000346 0.996                  0.492
+  expression    all39   male 23      -0.097600 0.246                  0.712
+  expression nonMHC19 female 56      -0.036900 0.611                  0.489
+  expression nonMHC19   male 23      -0.156000 0.165                  0.780
+ methylation    MHC20 female 56       0.034300 0.846                  0.476
+ methylation    MHC20   male 23      -0.089700 0.754                  0.523
+ methylation    all39 female 56       0.051700 0.753                  0.489
+ methylation    all39   male 23      -0.112000 0.678                  0.515
+ methylation nonMHC19 female 56       0.070000 0.654                  0.489
+ methylation nonMHC19   male 23      -0.136000 0.610                  0.545
+ AUROC_CI_L AUROC_CI_R perm_p_all39
+      0.302      0.610           NA
+      0.395      0.878           NA
+      0.337      0.647        0.997
+      0.493      0.931        0.248
+      0.334      0.644           NA
+      0.581      0.980           NA
+      0.322      0.631           NA
+      0.261      0.784           NA
+      0.334      0.644        0.757
+      0.259      0.771        0.674
+      0.334      0.644           NA
+      0.295      0.796           NA
+[4] Matched eQTM coupling (pooled, gene score):
+     gene      rho        p      fdr
+ HLA-DRB1 -0.49600 3.37e-06 0.000479
+    IKZF3 -0.39300 3.37e-04 0.013700
+     LAX1 -0.37800 5.96e-04 0.021800
+    EIF3B -0.25300 2.42e-02 0.346000
+   LPCAT2 -0.22600 4.51e-02 0.488000
+     AIF1 -0.22600 4.55e-02 0.488000
+   ZNF785 -0.19700 8.21e-02 0.572000
+  HLA-DMA -0.19400 8.65e-02 0.585000
+  SYNGAP1 -0.13900 2.21e-01 0.763000
+     PRR3 -0.13200 2.47e-01 0.778000
+   RASSF5 -0.12000 2.94e-01 0.807000
+    VARS2 -0.10900 3.41e-01 0.848000
+    AP4B1 -0.10300 3.65e-01 0.850000
+    WDR46 -0.09820 3.89e-01 0.854000
+   INPP5B -0.07540 5.09e-01 0.894000
+ C6orf136 -0.04830 6.72e-01 0.951000
+    PUS10 -0.04450 6.97e-01 0.959000
+     GNL1 -0.04210 7.13e-01 0.961000
+  SLC46A3 -0.00570 9.60e-01 0.993000
+ HLA-DPA1  0.00477 9.67e-01 0.993000
+     LSM2  0.00526 9.63e-01 0.993000
+    IKZF4  0.01190 9.17e-01 0.989000
+    PGAP3  0.01740 8.79e-01 0.987000
+    SH2B1  0.02620 8.18e-01 0.972000
+     WBP2  0.04420 6.99e-01 0.959000
+     KLF2  0.04460 6.96e-01 0.959000
+     BRD2  0.05520 6.29e-01 0.945000
+     DAXX  0.05980 6.00e-01 0.932000
+     MED1  0.06470 5.71e-01 0.925000
+   RETSAT  0.07410 5.16e-01 0.898000
+   H2AC15  0.09160 4.22e-01 0.858000
+    RPS18  0.09300 4.15e-01 0.858000
+    PHF19  0.09550 4.02e-01 0.858000
+    GPSM3  0.10900 3.40e-01 0.848000
+    RING1  0.13400 2.39e-01 0.774000
+   CSNK2B  0.16300 1.50e-01 0.695000
+    VPS52  0.21100 6.15e-02 0.542000
+    PEX13  0.24500 2.99e-02 0.392000
+      set n_genes median_rho_set frac_negative_set frac_fdr10_set
+    all39      38      -0.000463             0.500         0.0789
+ nonMHC19      19      -0.005700             0.526         0.1050
+    MHC20      19       0.004770             0.474         0.0526
+ median_rho_background frac_negative_background wilcox_p_vs_background
+               -0.0073                    0.524                  0.424
+               -0.0073                    0.524                  0.284
+               -0.0073                    0.524                  0.947
+ wilcox_p_absrho_vs_background n_background
+                         0.295         2000
+                         0.685         2000
+                         0.280         2000
+    sex-differential coupling: 102 pairs at p<0.05 of 1136; FDR<0.1 = 0
+[5-6] Sensitivity (per-gene hit counts):
+                                       analysis n_features female_p05
+                expression | no cell adjustment         38          1
+         methylation score | no cell adjustment         39          1
+                        expression | good vs no         38          2
+                 methylation score | good vs no         39          2
+ methylation score | Zhou-masked probes removed         39          2
+ female_fdr10 male_p05 male_fdr10 interaction_p05 interaction_fdr10
+            0        3          0               2                 0
+            1        2          0               2                 1
+            0        1          0              NA                NA
+            0        1          0              NA                NA
+            1        2          0               1                 1
+ expected_p05
+         1.90
+         1.95
+         1.90
+         1.95
+         1.95
+      set tests, min roast/camera p in any sensitivity row: 0.0162 
+
+Outputs: analyses/13_cross_omics_39_response/results/tables/Table51-56*.csv, analyses/13_cross_omics_39_response/results/figures/Figure16{a,b,c,d}_*.jpg
+=== Script 24 (39 cross-omics genes vs response) complete ===

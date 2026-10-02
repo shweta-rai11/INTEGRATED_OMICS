@@ -1,0 +1,29 @@
+﻿Result,Women,Men,Difference between the sexes
+Susceptibility (cross-omics),,,
+"Expression cohort, training partition","145 (86 RA, 59 controls)","38 (17 RA, 21 controls)",Men have about one quarter of the sample
+Methylation cohort,"491 (253 RA, 238 controls); training partition 345","196 (101 RA, 95 controls); training partition 138",
+"Differentially expressed genes, of 14,885","4,888","5,545",Not tested
+Genes with a differentially methylated region,"2,009","1,884",Not tested
+Genes with both; overlap odds ratio (95% CI),744; 1.24 (1.12–1.37),799; 1.28 (1.16–1.41),Intervals overlap almost completely
+"Network convergence, adjusted p",0.49,0.15,Not significant in either sex
+Direction test odds ratio; adjusted p,0.74; 0.31,0.56; 0.0059,Same direction in both; significant in men only
+Genes with genetic support in both layers,26,19,Not tested
+Biomarker genes (Tier 1),33 (7),27 (5),"21 shared, 12 in women only, 6 in men only"
+Biomarker genes with lower expression in RA,28 of 33,23 of 27,Same direction for all 21 shared genes
+Biomarker genes robust to cell composition,17 of 33,6 of 27,Not tested; consistent with the smaller male sample
+Sex-by-disease interaction among the 39 genes,,,None significant; smallest corrected value 0.17
+Treatment response (multi-omics),,,
+Patients; responders,56; 27 (48%),23; 11 (48%),Response rate the same
+Smallest detectable AUROC,0.71,0.82,Men have less power
+Genes associated with response at p < 0.05,2.9%,4.2%,Both below the 5% expected by chance
+Direction of the 200 highest-ranked CpGs in responders,177 more methylated,186 less methylated,Opposite; see interaction test below
+"Benchmark AUROC: expression, methylation, integrated","0.34, 0.43, 0.43","0.44, 0.52, 0.41",None above chance in either sex
+DIABLO; random forest (drugs pooled),0.47; 0.56,0.52; 0.58,None above chance in either sex
+Clinical-covariate baseline AUROC,0.49,0.09,Neither above its permutation null
+Signature agreement in monocytes; CD4-positive T cells,76%; 64%,51%; 67%,None above its permutation null
+"External cohort AUROC, expression signature (95% CI)",0.56 (0.40–0.71),0.77 (0.55–0.99),Male estimate rests on two non-responders
+"Susceptibility risk score AUROC, expression",0.49 (0.34–0.65),0.71 (0.49–0.93),Neither significant by permutation
+"HLA-DMA methylation, responders minus non-responders",+0.27 (p = 0.00028),−0.29 (p = 0.091),Tested: interaction family-wise p = 0.005
+Panel-restricted DIABLO AUROC (permutation p),0.65 (0.085),0.62 (0.23),Neither significant
+"Network-fusion clusters against response, p",0.42,0.22,No difference when women are subsampled to the male sample size
+Genome-wide sex-by-response interaction,,,"Expression: none. Methylation: diffuse excess, permutation p = 0.048, no individual CpG significant"

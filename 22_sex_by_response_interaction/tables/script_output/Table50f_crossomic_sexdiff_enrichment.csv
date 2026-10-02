@@ -1,0 +1,2 @@
+n_genes_both_omics,n_expr_sexdiff,n_meth_sexdiff,n_both,expected_both,odds_ratio,fisher_p
+12638,428,1368,55,46.328849501503406,1.2237376793717385,0.17796722188979616

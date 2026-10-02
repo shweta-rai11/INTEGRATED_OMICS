@@ -1,0 +1,11 @@
+A,B,block,n_stable_A,n_stable_B,n_shared,jaccard,shared_same_sign,shared_features
+female,male,expression,9,10,1,0.05555555555555555,1,AIF1
+female,male,methylation,7,18,0,0,0,
+female_Adalimumab,male_Adalimumab,expression,11,4,0,0,0,
+female_Adalimumab,male_Adalimumab,methylation,9,0,0,0,0,
+female_Etanercept,male_Etanercept,expression,8,7,1,0.07142857142857142,0,ZNF785
+female_Etanercept,male_Etanercept,methylation,10,16,1,0.04,0,cg00586094
+female_Adalimumab,female_Etanercept,expression,11,8,3,0.1875,3,WBP2;CSNK2B;VPS52
+female_Adalimumab,female_Etanercept,methylation,9,10,0,0,0,
+male_Adalimumab,male_Etanercept,expression,4,7,0,0,0,
+male_Adalimumab,male_Etanercept,methylation,0,16,0,0,0,

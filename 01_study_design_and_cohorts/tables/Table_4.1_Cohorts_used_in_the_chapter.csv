@@ -1,0 +1,5 @@
+﻿Analysis,Layer and tissue,Cohort,Samples,Role
+Cross-omics,"Expression microarray, whole blood","GSE93272 (Tasaki et al., 2018) and GSE110169 (Hu et al., 2018)","257 (RA 145, controls 112); training partition 183 (women 145: RA 86, controls 59; men 38: RA 17, controls 21)",Source of expression evidence (Chapter 2)
+Cross-omics,"Methylation 450K array, whole blood","GSE42861 (Liu et al., 2013)","687 after quality control (women 491: RA 253, controls 238; men 196: RA 101, controls 95); training partition 483 (women 345, men 138)",Source of methylation evidence (Chapter 3)
+Multi-omics,"RNA sequencing and EPIC methylation array, peripheral blood mononuclear cells","GSE138746 and GSE138653 (Tao et al., 2021)","80 patients matched across platforms (56 women, 24 men); 79 with mononuclear-cell RNA sequencing",Paired pre-treatment response cohort
+Multi-omics,"Expression microarray, whole blood","GSE15258 (Bienkowska et al., 2009)","86 profiled; 74 with a response label and resolved sex (57 women, 17 men); expression only",External replication

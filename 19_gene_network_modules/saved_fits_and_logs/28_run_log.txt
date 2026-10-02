@@ -1,0 +1,96 @@
+Warning messages:
+1: package ‘igraph’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+3: package ‘tidyr’ was built under R version 4.4.3 
+4: package ‘readr’ was built under R version 4.4.3 
+5: package ‘ggplot2’ was built under R version 4.4.3 
+
+===== Script 28: feature (gene) network fusion, all four sex x drug cells =====
+[settings] N_GENES=300; promoter regions=TSS1500/TSS200/5'UTR/1stExon; K=max(10,round(n/15)); alpha=0.5; T=20; edge keep quantile=0.95; N_PERM=2000
+'select()' returned 1:many mapping between keys and columns
+
+----- Cell: female, Adalimumab -----
+[data] n=27 (resp=14, non=13)
+[data] 12904 genes with complete expression + gene-level promoter methylation
+[data] node set capped at 300 genes
+[fusion] K=20; fused 300 x 300 gene-gene network
+[modules] 8 modules >= 5 genes (of 8 Louvain communities); sizes: M1=71, M2=64, M3=36, M4=39, M5=23, M6=21, M7=24, M8=22
+[5] Module activity vs responder status, female_adalimumab:
+ module n_genes mean_resp mean_non   diff perm_p   fdr
+     M1      71    -0.042    0.045 -0.088  0.433 0.861
+     M2      64    -0.070    0.075 -0.146  0.161 0.644
+     M3      36    -0.015    0.016 -0.031  0.753 0.861
+     M4      39     0.001   -0.001  0.002  0.983 0.983
+     M5      23    -0.052    0.056 -0.108  0.431 0.861
+     M6      21    -0.119    0.128 -0.247  0.102 0.644
+     M7      24    -0.019    0.020 -0.039  0.689 0.861
+     M8      22    -0.022    0.024 -0.045  0.719 0.861
+
+----- Cell: female, Etanercept -----
+[data] n=29 (resp=13, non=16)
+[data] 12904 genes with complete expression + gene-level promoter methylation
+[data] node set capped at 300 genes
+[fusion] K=20; fused 300 x 300 gene-gene network
+[modules] 7 modules >= 5 genes (of 7 Louvain communities); sizes: M1=35, M2=64, M3=54, M4=30, M5=28, M6=66, M7=23
+[5] Module activity vs responder status, female_etanercept:
+ module n_genes mean_resp mean_non   diff perm_p   fdr
+     M1      35     0.036   -0.029  0.065  0.586 0.683
+     M2      64     0.085   -0.069  0.154  0.349 0.683
+     M3      54     0.022   -0.018  0.040  0.440 0.683
+     M4      30     0.082   -0.067  0.149  0.197 0.683
+     M5      28    -0.019    0.015 -0.034  0.821 0.821
+     M6      66     0.046   -0.038  0.084  0.447 0.683
+     M7      23     0.026   -0.021  0.048  0.580 0.683
+
+----- Cell: male, Adalimumab -----
+[data] n=10 (resp=5, non=5)
+[data] 12904 genes with complete expression + gene-level promoter methylation
+[data] node set capped at 300 genes
+[fusion] K=20; fused 300 x 300 gene-gene network
+[modules] 12 modules >= 5 genes (of 12 Louvain communities); sizes: M1=26, M2=31, M3=25, M4=19, M5=34, M6=21, M7=31, M8=29, M9=24, M10=9, M11=37, M12=14
+[5] Module activity vs responder status, male_adalimumab:
+ module n_genes mean_resp mean_non   diff perm_p   fdr
+     M1      26    -0.014    0.014 -0.029  0.541 0.846
+     M2      31     0.083   -0.083  0.166  0.682 0.846
+     M3      25    -0.039    0.039 -0.078  0.839 0.915
+     M4      19     0.157   -0.157  0.315  0.550 0.846
+     M5      34     0.145   -0.145  0.291  0.705 0.846
+     M6      21     0.069   -0.069  0.138  1.000 1.000
+     M7      31    -0.218    0.218 -0.436  0.092 0.846
+     M8      29     0.061   -0.061  0.121  0.327 0.846
+     M9      24    -0.132    0.132 -0.264  0.316 0.846
+    M10       9     0.055   -0.055  0.109  0.694 0.846
+    M11      37     0.214   -0.214  0.428  0.225 0.846
+    M12      14     0.138   -0.138  0.277  0.675 0.846
+
+----- Cell: male, Etanercept -----
+[data] n=13 (resp=6, non=7)
+[data] 12904 genes with complete expression + gene-level promoter methylation
+[data] node set capped at 300 genes
+[fusion] K=20; fused 300 x 300 gene-gene network
+[modules] 11 modules >= 5 genes (of 11 Louvain communities); sizes: M1=24, M2=25, M3=34, M4=21, M5=42, M6=29, M7=43, M8=26, M9=20, M10=26, M11=10
+[5] Module activity vs responder status, male_etanercept:
+ module n_genes mean_resp mean_non   diff perm_p   fdr
+     M1      24     0.011   -0.009  0.020  0.459 0.600
+     M2      25    -0.033    0.028 -0.060  0.945 0.945
+     M3      34     0.100   -0.086  0.186  0.520 0.600
+     M4      21    -0.019    0.016 -0.035  0.545 0.600
+     M5      42    -0.096    0.082 -0.178  0.282 0.587
+     M6      29    -0.102    0.088 -0.190  0.295 0.587
+     M7      43    -0.194    0.166 -0.360  0.152 0.559
+     M8      26    -0.131    0.112 -0.243  0.135 0.559
+     M9      20     0.036   -0.031  0.067  0.373 0.587
+    M10      26    -0.185    0.159 -0.344  0.366 0.587
+    M11      10    -0.193    0.165 -0.358  0.104 0.559
+
+===== Cross-cohort summary (best module per cell, BEFORE any across-cell correction) =====
+    sex       drug  n n_genes n_modules best_module best_perm_p best_fdr
+ female Adalimumab 27     300         8          M6       0.102    0.644
+ female Etanercept 29     300         7          M4       0.197    0.683
+   male Adalimumab 10     300        12          M7       0.092    0.846
+   male Etanercept 13     300        11         M11       0.104    0.559
+
+[global FDR across all 38 modules, all 4 cells] modules surviving FDR<0.05: 0
+
+Outputs: Table70/70b/70c per cell, Table71 + Table71b cross-cohort, Figure20a/20b per cell
+=== Script 28 (feature network fusion, all four cells) complete ===

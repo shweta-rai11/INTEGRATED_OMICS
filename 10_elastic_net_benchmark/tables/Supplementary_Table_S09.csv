@@ -1,0 +1,6 @@
+﻿Supplementary Table S9. Elastic-net benchmark: DeLong comparisons of the integrated model with each single-layer model,,,
+sex,comparison,delong_p,auc_diff
+female,A_vs_C,0.4087658234890032,0.0919540229885057
+female,B_vs_C,0.9235003219556372,0.0038314176245211
+male,A_vs_C,0.7991564255413844,-0.0303030303030302
+male,B_vs_C,0.0122648544926949,-0.1136363636363636

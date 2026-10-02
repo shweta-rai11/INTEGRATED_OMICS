@@ -1,0 +1,18 @@
+﻿"Supplementary Table S2. Formal tests of cross-omics convergence and direction, with the cell counts of each 2 x 2 table (a, b, c, d as defined in the note column), estimates, confidence intervals and Benjamini-Hochberg adjusted p-values",,,,,,,,,,,,
+test,sex,n,a,b,c,d,estimate,ci_lo,ci_hi,p,note,p_BH
+A DEG x DMR overlap,female,14885,744,4144,1265,8732,1.23925422813483,1.12218672844639,1.36800821524351,1.98012420846999e-05,a=DEG&DMR b=DEG only c=DMR only d=neither; OR>1 = overlap beyond chance,0.0001584099366775
+G DEGnWGCNA x DMRnWGCNA overlap,female,7933,93,1158,431,6251,1.16472367293189,0.912668551252301,1.47423812088916,0.214558058273522,a=both b=expression only c=methylation only d=neither; expected a=82.6,0.490418418910909
+B eQTL-MR genes enriched for DMR,female,1472,7,25,235,1205,1.43534773161696,0.518039192254921,3.46452371358874,0.466257663050342,a=MR-causal&DMR b=MR-causal no DMR c=not causal&DMR d=neither,0.573855585292728
+C direction: hyper x down (all),female,708,314,199,133,62,0.735873626789777,0.508929316303352,1.05694268405398,0.09749317616862,a=hyper&down b=hyper&up c=hypo&down d=hypo&up; OR>1 = inverse coupling beyond the marginal hyper/down excess,0.311978163739584
+C direction: hyper x down (promoter DMR),female,484,199,168,70,47,0.795699679023526,0.508139180826364,1.23857597604393,0.336326491696503,"as above, restricted by DMR location",0.516927083333333
+C direction: hyper x down (gene-body only DMR),female,188,97,21,56,14,1.15386208444081,0.50019823143983,2.59842276515331,0.703056702112294,"as above, restricted by DMR location",0.74992714891978
+D eQTL-MR vs mQTL-MR opposite sign,female,26,16,10,,,0.615384615384615,0.405707535298592,0.79773975634498,0.326939582824707,a=opposite sign b=same sign; >0.5 = consistent with repressive methylation,0.516927083333333
+D eQTL-MR vs mQTL-MR opposite sign (non-MHC),female,12,8,4,,,0.666666666666667,0.348875506418814,0.900753908850417,0.3876953125,non-MHC genes only,0.516927083333333
+A DEG x DMR overlap,male,14885,799,4746,1085,8255,1.28082766167535,1.15956247419737,1.41441655146817,9.6294575055996e-07,a=DEG&DMR b=DEG only c=DMR only d=neither; OR>1 = overlap beyond chance,1.54071320089594e-05
+G DEGnWGCNA x DMRnWGCNA overlap,male,7911,91,1166,377,6277,1.29938496501841,1.01321457561379,1.65279531458593,0.0367097936872589,a=both b=expression only c=methylation only d=neither; expected a=74.4,0.146839174749036
+B eQTL-MR genes enriched for DMR,male,1474,6,19,230,1219,1.67299290489588,0.54088652265385,4.41742067251383,0.270919174176536,a=MR-causal&DMR b=MR-causal no DMR c=not causal&DMR d=neither,0.516927083333333
+C direction: hyper x down (all),male,776,325,248,142,61,0.563365845579046,0.392480603355374,0.802367393123335,0.0011074226465818,a=hyper&down b=hyper&up c=hypo&down d=hypo&up; OR>1 = inverse coupling beyond the marginal hyper/down excess,0.0059062541151032
+C direction: hyper x down (promoter DMR),male,583,267,221,59,36,0.737556160557969,0.455148605654893,1.18249289432801,0.214200917289219,"as above, restricted by DMR location",0.490418418910909
+C direction: hyper x down (gene-body only DMR),male,150,44,14,71,21,0.930032854747198,0.402512671941768,2.19702738221008,0.845776054182749,"as above, restricted by DMR location",0.845776054182749
+D eQTL-MR vs mQTL-MR opposite sign,male,19,12,7,,,0.631578947368421,0.383577923314405,0.8371141278449,0.359283447265625,a=opposite sign b=same sign; >0.5 = consistent with repressive methylation,0.516927083333333
+D eQTL-MR vs mQTL-MR opposite sign (non-MHC),male,9,6,3,,,0.666666666666667,0.29929505620854,0.925145368580308,0.5078125,non-MHC genes only,0.580357142857143

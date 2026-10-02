@@ -1,0 +1,61 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.4.3 
+2: package 'tidyr' was built under R version 4.4.3 
+3: package 'readr' was built under R version 4.4.3 
+4: package 'ggplot2' was built under R version 4.4.3 
+
+===== Script 23: external replication in GSE15258 (whole blood, anti-TNF, inferred sex) =====
+[1/6] 86 samples; characteristics recorded: tissue | disease state | protocol | disease activity (das28_v1) | disease activity (das28_v3) | response to anti-tnf therapy
+      expression matrix: 54675 probes x 86 samples, range 2.18-15.56 (log2 GCRMA)
+[2/6] Inferred sex (XIST vs RPS4Y1/DDX3Y/KDM5D/EIF1AY):
+     sex MEDIUM NA NORESPONSE RESPONSE
+1 female     20  9         20       17
+2   male      8  2          2        7
+3   <NA>      1  0          0        0
+      ambiguous (XIST/Y disagree, excluded): 1
+[3/6] 11572 Ensembl genes after best-probe collapse and expression filter (log2 > 3.0 in >= 20% of samples)
+      analysis cohort: 74 patients (female 57 [37 resp / 20 non], male 17 [15 resp / 2 non])
+[4/6] GSE15258 genome-wide: female FDR<0.1 = 0, male FDR<0.1 = 1, sex x response FDR<0.1 = 0
+
+[5A] Script-19 candidates in GSE15258 (same inferred sex):
+     sex                                          call  n
+1 female             not measured on GPL570 / filtered 30
+2 female replicated (same direction, one-sided p<0.05)  1
+3 female                            reversed direction 11
+4 female                          same direction, n.s. 15
+5   male             not measured on GPL570 / filtered 43
+6   male replicated (same direction, one-sided p<0.05)  1
+7   male                            reversed direction 32
+8   male                          same direction, n.s. 43
+
+[5B/5C] Discovery signatures applied to GSE15258 (sign agreement + AUROC, permutation-calibrated):
+   signature signature_sex target_sex comparison n_genes_matched frac_same_sign
+1     top200        female     female   same sex              84          0.512
+2     top200        female       male  other sex              84          0.393
+3     top200          male     female  other sex             107          0.346
+4     top200          male       male   same sex             107          0.617
+5 candidates        female     female   same sex              27          0.593
+6 candidates        female       male  other sex              27          0.370
+7 candidates          male     female  other sex              76          0.342
+8 candidates          male       male   same sex              76          0.579
+  spearman_rho null_mean_frac p_perm_frac auroc auroc_ci_lo auroc_ci_hi
+1        0.101          0.500       0.457 0.557       0.399       0.715
+2       -0.071          0.496       0.995 0.200       0.000       0.506
+3       -0.181          0.504       0.973 0.392       0.241       0.542
+4        0.092          0.505       0.102 0.767       0.546       0.988
+5        0.363          0.497       0.242 0.578       0.427       0.729
+6       -0.132          0.491       0.976 0.267       0.000       0.691
+7       -0.246          0.506       0.970 0.378       0.224       0.533
+8        0.001          0.508       0.250 0.667       0.420       0.914
+  p_perm_auroc
+1        0.236
+2        0.905
+3        0.912
+4        0.139
+5        0.162
+6        0.839
+7        0.941
+8        0.254
+
+Outputs: analyses/12_external_replication_GSE15258/results/tables/Table51{,b,c,d,e}_*.csv, analyses/12_external_replication_GSE15258/results/figures/Figure16-17_*.jpg
+=== Script 23 (GSE15258 external replication) complete ===

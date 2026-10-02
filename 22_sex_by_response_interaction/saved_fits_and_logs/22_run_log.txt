@@ -1,0 +1,85 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.4.3 
+2: package 'tidyr' was built under R version 4.4.3 
+3: package 'readr' was built under R version 4.4.3 
+4: package 'ggplot2' was built under R version 4.4.3 
+
+===== Script 22: formal sex x response interaction (expression + methylation) =====
+[cohort] n=79 (female 56, male 23; responder 38, non 41)
+[1/5] Expression: 18146 genes; interaction p<0.05 = 646 (3.6%); FDR<0.1 = 0
+      vs script 19 approximation: Spearman(-log10 p) = 0.988, direction agreement = 0.986, Jaccard(p<0.05) = 0.659
+[2/5] Methylation: 829002 autosomal CpGs (18465 chrX/chrY excluded; 286943 NA cells mean-imputed)
+      interaction p<0.05 = 151009 (18.2%); FDR<0.1 = 0
+[2b] Calibration: 20 methylation / 100 expression label permutations (within sex x drug)...
+         omic n_features obs_frac_p05 obs_lambda null_mean_frac_p05
+1  expression      18146       0.0356     0.8851             0.0513
+2 methylation     829002       0.1822     2.8203             0.0542
+  null_q95_frac_p05 null_mean_lambda p_perm_frac n_perm
+1            0.0978           1.0502      0.7327    100
+2            0.1354           1.2158      0.0476     20
+      calibrated: expression empirical p<0.05 = 630 (3.5%), FDR<0.1 = 0; methylation empirical p<0.05 = 142158 (17.1%), FDR<0.1 = 0
+[3/5] Gene-level: 12638 genes in both omics; expression sex-diff 428, methylation sex-diff 1368, both 55 (expected 46.3), OR=1.22, Fisher p=0.178
+[4/5] Script-19 candidates (>=2 angles) under the formal interaction test:
+     sex                                    formal_call  n
+1 female            not sex-differential in formal test 25
+2 female                 sex-differential in expression 30
+3 female sex-differential in expression AND methylation  5
+4 female                sex-differential in methylation  2
+5   male            not sex-differential in formal test 23
+6   male                 sex-differential in expression 85
+7   male sex-differential in expression AND methylation  7
+8   male                sex-differential in methylation 12
+      Cross-family candidates (top 12 per sex):
+      sex     gene n_families expr_interaction_p meth_gene_p
+1  female   TRIM24          3           0.025100      0.3250
+2  female    DNAL4          2           0.025000      1.0000
+3  female  SLC26A1          2           0.005710      0.9360
+4  female  SNRNP25          2           0.047800      0.3960
+5  female   KCNK17          2           0.032600      0.0105
+6  female    RCAN2          2           0.023200      0.0653
+7  female   FUNDC1          2           0.037600          NA
+8  female   HIBADH          2           0.000382      0.0115
+9  female    SIMC1          2           0.001090      0.9040
+10 female    PRDM5          2           0.003500      0.1300
+11 female     TERT          2           0.004900      0.0678
+12 female     NEBL          2           0.004820      0.0349
+13   male IL6ST-DT          3           0.036800          NA
+14   male   GNPDA1          3           0.032800      0.0462
+15   male    NUDT5          2           0.006400      0.1220
+16   male    BLVRA          2           0.006160      0.6370
+17   male     POGZ          2           0.012300      0.2780
+18   male    CASZ1          2           0.019500      0.1190
+19   male    COX19          2           0.036800      0.0229
+20   male  STIMATE          2           0.036800          NA
+21   male   NDFIP1          2           0.004620      0.8650
+22   male    AVPI1          2           0.032200      0.3760
+23   male   RPSAP8          2           0.018900          NA
+24   male  GLYR1P1          2           0.023000          NA
+                                      formal_call
+1                  sex-differential in expression
+2                  sex-differential in expression
+3                  sex-differential in expression
+4                  sex-differential in expression
+5  sex-differential in expression AND methylation
+6                  sex-differential in expression
+7                  sex-differential in expression
+8  sex-differential in expression AND methylation
+9                  sex-differential in expression
+10                 sex-differential in expression
+11                 sex-differential in expression
+12 sex-differential in expression AND methylation
+13                 sex-differential in expression
+14 sex-differential in expression AND methylation
+15                 sex-differential in expression
+16                 sex-differential in expression
+17                 sex-differential in expression
+18                 sex-differential in expression
+19 sex-differential in expression AND methylation
+20                 sex-differential in expression
+21                 sex-differential in expression
+22                 sex-differential in expression
+23                 sex-differential in expression
+24                 sex-differential in expression
+
+Outputs: analyses/11_sex_by_response_interaction/results/tables/Table50{,b,c,d,e,f}_*.csv, analyses/11_sex_by_response_interaction/results/figures/Figure15{,b}_*.jpg
+=== Script 22 (sex x response interaction) complete ===

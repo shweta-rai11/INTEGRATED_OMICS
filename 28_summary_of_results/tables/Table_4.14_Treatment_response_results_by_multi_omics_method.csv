@@ -1,0 +1,7 @@
+﻿Method,Genome-wide features,"Susceptibility panel (37 genes, 971 CpGs)",Shown in
+Elastic net,Integrated model AUROC 0.43 in women and 0.41 in men; no improvement on either single layer,Methylation model in women 0.67 (permutation p = 0.045); expression model 0.44 to 0.62 in the six strata,Tables 4.7 and 4.9; Figures 4.8 and 4.15A
+DIABLO,0.47 in women and 0.52 in men with the drugs pooled; 0.30 to 0.67 in the drug-by-sex strata,0.65 in women (p = 0.085) and 0.62 in men (p = 0.23); 0.80 in men on etanercept (p = 0.050),Tables 4.10 and 4.13; Figures 4.15 and A4.1 to A4.4
+Random forest,0.56 in women and 0.58 in men with the drugs pooled; 0.14 to 0.81 in the drug-by-sex strata,Not fitted,Tables 4.9 and 4.10; Figures A4.1 to A4.4
+Similarity network fusion,"As a classifier, 0.00 to 0.63 in the drug-by-sex strata; clusters not associated with response (whole cohort p = 0.26)",Clusters not associated with response (women p = 0.42; men p = 0.22),"Table 4.10; Figures 4.9A, A4.1, A4.2 and A4.7"
+MOFA+,None of 15 factors associated with response; two associated with sex,None of 38 factors associated with response after correction (smallest false discovery rate 0.35),"Figures 4.9, 4.16 and A4.8"
+Integrative clustering,Two clusters not associated with response (p = 0.11),Not fitted,Text

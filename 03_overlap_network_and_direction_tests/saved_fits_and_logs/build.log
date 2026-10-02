@@ -1,0 +1,6 @@
+Warning message:
+package 'data.table' was built under R version 4.4.3 
+[21:36:48] CpG-gene map: 406953 pairs, 365860 CpGs, 21182 genes
+Error in eval(jsub, SDenv, parent.frame()) : object 'gene' not found
+Calls: [ ... mysub -> sub -> is.factor -> mysub -> sub -> is.factor
+Execution halted

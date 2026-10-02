@@ -1,0 +1,24 @@
+sex,gene,ENSEMBL,expr_direction,expr_logFC,expr_p,top_CpG,cpg_region,cpg_island,meth_direction,delta_M,meth_p,n_cpg_annotated_to_gene,biological_pattern
+female,SLC26A1,ENSG00000145217,UP in responders,1.743,1.46e-4,cg11629380,Body,Island,HYPERmethylated in responders,0.135,0.0255,56,concordant (gene-body hypermethylation -> higher expression)
+female,KCNK17,ENSG00000124780,UP in responders,2.005,1.57e-4,cg20869405,Body,N_Shelf,HYPERmethylated in responders,0.177,0.148,25,concordant (gene-body hypermethylation -> higher expression)
+female,DSP,ENSG00000096696,UP in responders,2.87,2.88e-4,cg24931324,Body,OpenSea,HYPERmethylated in responders,0.244,0.0211,34,concordant (gene-body hypermethylation -> higher expression)
+female,BUB1B,ENSG00000156970,DOWN in responders,-1.603,5.62e-4,cg04774722,TSS1500,N_Shore,HYPERmethylated in responders,0.119,0.0592,29,concordant (promoter hypermethylation -> lower expression)
+female,GRB10,ENSG00000106070,DOWN in responders,-0.559,0.00103,cg00350885,5'UTR,N_Shore,HYPOmethylated in responders,-0.508,0.0117,177,non-canonical / not the textbook direction
+female,PIANP,ENSG00000139200,DOWN in responders,-1.655,0.00134,cg24156659,5'UTR,Island,HYPOmethylated in responders,-0.212,0.0802,15,non-canonical / not the textbook direction
+female,DNAL4,ENSG00000100246,DOWN in responders,-0.388,0.00198,cg08534256,5'UTR,Island,HYPERmethylated in responders,0.214,0.0123,18,concordant (promoter hypermethylation -> lower expression)
+female,TUBE1,ENSG00000074935,UP in responders,0.333,0.00236,cg10140286,Body,N_Shore,HYPERmethylated in responders,0.157,0.126,32,concordant (gene-body hypermethylation -> higher expression)
+female,SNRNP25,ENSG00000161981,DOWN in responders,-0.395,0.003,cg07181413,TSS1500,N_Shore,HYPERmethylated in responders,0.117,0.202,17,concordant (promoter hypermethylation -> lower expression)
+female,EFL1,ENSG00000140598,DOWN in responders,-0.212,0.00544,NA,NA,NA,NA,NA,NA,NA,NA
+male,STIMATE,ENSG00000213533,UP in responders,0.444,6.55e-5,NA,NA,NA,NA,NA,NA,NA,NA
+male,ATR,ENSG00000175054,UP in responders,0.26,9.26e-5,cg20938830,Body,OpenSea,HYPOmethylated in responders,-0.299,0.0257,30,non-canonical / not the textbook direction
+male,NUDT5,ENSG00000165609,UP in responders,0.264,2.88e-4,cg13430851,5'UTR,N_Shore,HYPOmethylated in responders,-0.313,0.016,41,concordant (promoter hypomethylation -> higher expression)
+male,UBXN1,ENSG00000162191,DOWN in responders,-0.229,2.91e-4,cg05621131,3'UTR,N_Shore,HYPOmethylated in responders,-0.157,0.0941,25,non-canonical / not the textbook direction
+male,MMS22L,ENSG00000146263,UP in responders,0.386,7.27e-4,cg19535507,Body,OpenSea,HYPOmethylated in responders,-0.233,0.0813,12,non-canonical / not the textbook direction
+male,POGZ,ENSG00000143442,UP in responders,0.246,8e-4,cg15197893,5'UTR,OpenSea,HYPOmethylated in responders,-0.397,0.0133,45,concordant (promoter hypomethylation -> higher expression)
+male,CREB3L2,ENSG00000182158,UP in responders,0.376,8.72e-4,cg08459437,Body,OpenSea,HYPOmethylated in responders,-0.527,0.0028,83,non-canonical / not the textbook direction
+male,BLVRA,ENSG00000106605,DOWN in responders,-0.727,0.00118,cg19173487,5'UTR,OpenSea,HYPOmethylated in responders,-0.184,0.0125,27,non-canonical / not the textbook direction
+male,GLYR1P1,ENSG00000237788,UP in responders,2.14,0.00121,NA,NA,NA,NA,NA,NA,NA,NA
+male,COX19,ENSG00000240230,UP in responders,0.292,0.00153,cg00694777,3'UTR,N_Shore,HYPOmethylated in responders,-0.316,0.00213,37,non-canonical / not the textbook direction
+male,NDFIP1,ENSG00000131507,DOWN in responders,-0.28,0.0016,cg07392085,Body,S_Shore,HYPERmethylated in responders,0.548,0.0335,27,non-canonical / not the textbook direction
+male,CASZ1,ENSG00000130940,UP in responders,0.551,0.00161,cg09415955,Body,S_Shore,HYPOmethylated in responders,-0.347,0.00112,211,non-canonical / not the textbook direction
+male,PRDM10,ENSG00000170325,UP in responders,0.398,0.00225,cg16166054,Body,OpenSea,HYPOmethylated in responders,-0.293,0.0134,72,non-canonical / not the textbook direction

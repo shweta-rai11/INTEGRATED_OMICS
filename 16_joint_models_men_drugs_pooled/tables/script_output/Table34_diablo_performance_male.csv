@@ -1,0 +1,2 @@
+sex,model,auroc,ci_lo,ci_hi,n,n_scored,excludes_chance
+male,DIABLO,0.5227272727272727,0.27342157647960597,0.7720329689749394,23,23,FALSE

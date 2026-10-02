@@ -1,0 +1,2 @@
+item,sex,drug,method,n,auroc,ci_lo,ci_hi,excludes_chance
+6,male,pooled(ADA+ETN),RandomForest,23,0.5757575757575757,0.3212897645032318,0.8302253870119198,FALSE

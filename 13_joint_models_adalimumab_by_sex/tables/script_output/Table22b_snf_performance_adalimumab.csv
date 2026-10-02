@@ -1,0 +1,5 @@
+sex,drug,variant,auroc,ci_lo,ci_hi,n,n_scored,excludes_chance
+female,Adalimumab,unsupervised,0.16483516483516483,0,0.3396114380162859,27,27,TRUE
+female,Adalimumab,response_informed,0.33516483516483514,0.11625448696310292,0.5540751833665674,27,27,FALSE
+male,Adalimumab,unsupervised,0,0,0,10,10,TRUE
+male,Adalimumab,response_informed,0.32,0,0.7348461825388981,10,10,FALSE

@@ -1,0 +1,10 @@
+﻿Layer,Omics,Definition and threshold
+Differentially expressed gene,Expression,"Moderated t-test (limma; Ritchie et al., 2015) in the training partition; false discovery rate below 0.05 and absolute log2 fold change above 0.1, per sex"
+Co-expression candidate,Expression,"Differentially expressed gene assigned to an RA-associated co-expression module (WGCNA; Langfelder and Horvath, 2008)"
+Expression causality,Expression,"Two-sample Mendelian randomisation (Hemani et al., 2018) with cis expression quantitative trait loci from eQTLGen (Võsa et al., 2021) against RA genome-wide association statistics (Okada et al., 2014); inverse-variance-weighted estimate with two or more instruments (Burgess, Butterworth and Thompson, 2013), Wald ratio with one; false discovery rate below 0.05 within sex"
+Expression colocalisation,Expression,"Posterior probability of a shared causal variant (Giambartolomei et al., 2014; Wallace, 2020) for each gene with Mendelian randomisation support"
+Differentially methylated region,Methylation,"Region-level test (DMRcate; Peters et al., 2015) in the training partition; false discovery rate below 0.05; direction from the mean difference in methylation"
+Co-methylation candidate,Methylation,CpG inside a significant region and belonging to the co-methylation module most strongly associated with RA in that sex
+Methylation causality,Methylation,"Two-sample Mendelian randomisation with cis methylation quantitative trait loci from GoDMC (Min et al., 2021; p below 5 × 10⁻⁸), Wald ratio with one instrument and inverse-variance-weighted estimate with two or more; false discovery rate below 0.05 within sex, with a Steiger directionality test (Hemani, Tilling and Davey Smith, 2017)"
+Sex-by-disease interaction,Both,"Interaction term in the expression model (Chapter 2) and in the CpG-level and region-level methylation models (Chapter 3; Suderman et al., 2018); used only for sex-specificity testing"
+Cell-composition-adjusted expression,Expression,Differential expression model refitted with the first three principal components of the estimated leukocyte composition as covariates (Chapter 2); used only for the robustness assessment

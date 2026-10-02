@@ -1,0 +1,3 @@
+sex,drug,model,auroc,ci_lo,ci_hi,n,n_scored,excludes_chance
+female,Adalimumab,DIABLO,0.40384615384615385,0.21538807840961025,0.5923042292826974,27,27,FALSE
+male,Adalimumab,DIABLO,0.30000000000000004,0,0.6098975161522806,10,10,FALSE

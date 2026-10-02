@@ -1,0 +1,40 @@
+﻿Gene,Region,Tier (women / men),Expression MR odds ratio,Methylation MR odds ratio,Expression colocalisation,Robust to cell adjustment (women / men)
+AP4B1,Non-MHC,2 / 2,1.42,0.12,Not supported,No / No
+EIF3B,Non-MHC,2 / 2,–,0.62,–,Yes / Yes
+IKZF3,Non-MHC,2 / 2,1.17,0.59,Supportive,Yes / No
+IKZF4,Non-MHC,2 / –,0.61,0.71,Not supported,Yes / –
+INPP5B,Non-MHC,2 / 2,1.10,2.37,Not supported,No / No
+KLF2,Non-MHC,2 / 2,0.54,1.09,Inconclusive,No / No
+LAX1,Non-MHC,2 / –,1.08,0.84,Inconclusive,Yes / –
+LPCAT2,Non-MHC,2 / 2,1.10,0.54,Supportive,Yes / No
+MED1,Non-MHC,– / 2,0.73,–,Inconclusive,– / Yes
+PEX13,Non-MHC,2 / –,–,1.35,–,No / –
+PGAP3,Non-MHC,2 / 1,0.86,1.99,Not supported,Yes / No
+PHF19,Non-MHC,1 / 2,0.79,1.17,Supportive,Yes / Yes
+PUS10,Non-MHC,2 / –,–,1.35,–,Yes / –
+RASSF5,Non-MHC,2 / –,–,0.85,–,No / –
+RETSAT,Non-MHC,2 / –,0.92,1.24,Supportive,No / –
+SH2B1,Non-MHC,2 / 1,0.49,0.87,Supportive,Yes / No
+SLC46A3,Non-MHC,– / 2,–,1.14,–,– / No
+WBP2,Non-MHC,– / 2,–,1.17,–,– / No
+ZNF785,Non-MHC,2 / 2,1.90,1.80,Supportive,Yes / Yes
+AIF1,MHC,1 / 2,0.56,0.07,Not supported,No / No
+BRD2,MHC,1 / 1,1.55,11.36,Not supported,Yes / No
+C6orf136,MHC,2 / 2,0.54,3.50,Not supported,Yes / No
+CSNK2B,MHC,2 / 1,0.55,0.31,Not supported,No / No
+DAXX,MHC,2 / 2,0.48,3.91,Not supported,Yes / No
+GNL1,MHC,2 / –,4.63,3.22,Not supported,Yes / –
+GPSM3,MHC,2 / –,–,0.39,–,No / –
+H2AC15,MHC,2 / 2,–,0.68,–,No / Yes
+HLA-DMA,MHC,1 / 2,0.56,0.08,Not supported,No / Yes
+HLA-DPA1,MHC,2 / –,1.77,0.43,Not supported,No / –
+HLA-DRB1,MHC,1 / 2,0.34,1.90,Inconclusive,No / No
+LSM2,MHC,2 / –,1.74,0.24,Not supported,Yes / –
+PRR3,MHC,– / 2,–,3.22,–,– / No
+RING1,MHC,– / 2,–,0.55,–,– / No
+RPS18,MHC,– / 2,–,1.61,–,– / No
+SYNGAP1,MHC,2 / –,–,1.84,–,No / –
+VARS2,MHC,2 / 2,1.20,0.50,Not supported,No / No
+VPS52,MHC,2 / 1,0.41,1.61,Not supported,Yes / No
+WDR46,MHC,1 / 2,4.53,0.20,Not supported,Yes / No
+ZBTB9,MHC,1 / –,1.59,5.30,Not supported,No / –

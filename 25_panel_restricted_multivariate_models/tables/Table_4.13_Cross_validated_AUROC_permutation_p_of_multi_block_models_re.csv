@@ -1,0 +1,7 @@
+﻿Stratum,Patients (responders),DIABLO,Non-sparse model
+"Women, both drugs",56 (27),0.654 (0.085),0.521 (0.47)
+"Men, both drugs",23 (11),0.617 (0.23),0.645 (0.18)
+"Women, adalimumab",27 (14),0.609 (0.20),0.620 (0.19)
+"Women, etanercept",29 (13),0.622 (0.19),0.598 (0.24)
+"Men, adalimumab",10 (5),0.296 (0.86),0.296 (0.82)
+"Men, etanercept",13 (6),0.800 (0.050),0.871 (0.025)

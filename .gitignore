@@ -1,0 +1,60 @@
+# Chapter 4 (integrated omics): code and results only.
+# Tracked: every scripts/, tables/ and figures/ folder.
+# Not tracked: data, documents, binary intermediates and files too large for GitHub.
+
+# ---- data (about 27 GB; raw GEO, GoDMC and GWAS downloads and processed matrices)
+00_shared_data/
+# ---- working copies of the Chapter 2 and Chapter 3 projects (they have their own repositories)
+02_upstream_evidence_layers_chapters_2_and_3/other_project_files/
+
+# ---- documents: thesis text and drafts stay local
+*.md
+!README.md
+*.docx
+*.doc
+*.pptx
+~$*
+
+# ---- binary intermediates (saved model fits), regenerable from the scripts
+*.rds
+*.RData
+*.hdf5
+
+# ---- system and editor files
+.DS_Store
+.claude/
+.Rhistory
+.Rproj.user/
+
+# ---- individual files above 25 MB (genome-wide tables; regenerable from the scripts)
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_B.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_B_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_CD4T.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_CD4T_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_CD8T.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_CD8T_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_Mono.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_Mono_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_NK.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_NK_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_Neutro.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_female_Neutro_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_B.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_B_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_CD4T.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_CD4T_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_CD8T.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_CD8T_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_Mono.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_Mono_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_NK.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_NK_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_Neutro.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_male_Neutro_bacon.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/04_DIFFERENTIAL_METHYLATION_SVA/TABLE/dmp_combined_full.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/04_DIFFERENTIAL_METHYLATION_SVA/TABLE/dmp_female_full.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/04_DIFFERENTIAL_METHYLATION_SVA/TABLE/dmp_interaction_sva_full.csv
+/02_upstream_evidence_layers_chapters_2_and_3/tables/script_output/methylomics_chapter_3/04_DIFFERENTIAL_METHYLATION_SVA/TABLE/dmp_male_full.csv
+/03_overlap_network_and_direction_tests/input_data/eqtl_sig_genes_godmc_rows.csv
+/08_response_cohort_and_data_quality/tables/script_output/Table2_cpg_gene_annotation.csv
+/18_whole_cohort_unsupervised_integration/tables/script_output/Table80c_SNF_cluster_defining_features.csv
